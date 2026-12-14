@@ -1,27 +1,26 @@
 <!doctype html>
-<html lang="en" class="dark">
+<html lang="en" class="light">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Sandeep Hipparagi — AI Systems &amp; Research Portfolio</title>
-  <meta name="description" content="AI/ML Developer &amp; Researcher. Multi-Agent Systems, Self-Healing Architectures, and Production LLM Infrastructure. Founder of BluePatterns AI." />
-  <meta name="theme-color" content="#ff5e2c" />
-  
-  <!-- Open Graph / Facebook -->
+  <title>Sandeep Hipparagi — AI Systems Architect &amp; Researcher</title>
+  <meta name="description" content="AI Builder, AI Researcher &amp; Principal Systems Architect. Deterministic agent harnesses, zero-trust MCP policy enclaves, inference routing, and production AI workflows." />
+  <meta name="theme-color" content="#FF5500" />
+
+  <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://sandeep-hipparagi.github.io/Sandeep-Hipparagi/" />
-  <meta property="og:title" content="Sandeep Hipparagi — Production AI Architect &amp; Researcher" />
+  <meta property="og:title" content="Sandeep Hipparagi — Principal AI Systems Architect" />
   <meta property="og:description" content="The real advantage in AI is not just the model. It is the architecture around it." />
   <meta property="og:image" content="assets/video/poster.jpg" />
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://sandeep-hipparagi.github.io/Sandeep-Hipparagi/" />
-  <meta name="twitter:title" content="Sandeep Hipparagi — Production AI Architect &amp; Researcher" />
+  <meta name="twitter:title" content="Sandeep Hipparagi — Principal AI Systems Architect" />
   <meta name="twitter:description" content="The real advantage in AI is not just the model. It is the architecture around it." />
   <meta name="twitter:image" content="assets/video/poster.jpg" />
 
-  <!-- Self-hosted font declarations with system fallbacks -->
   <style>
     @font-face {
       font-family: "Geist";
@@ -66,29 +65,37 @@
       font-display: swap;
     }
 
-    /* CSS / UI Tokens (Modeled on /brag aesthetic: burnt-orange & obsidian) */
-    /* MIT License notice: CSS/JS interaction patterns inspired by /brag (github.com/latent-spaces/brag) */
+    /* Editorial Design Tokens: Milky White (#FAF9F6), Obsidian Black (#0D0D0D), Signal Orange (#FF5500) */
     :root {
-      --accent: #ff5e2c;
-      --accent-dark: #c8421a;
+      --milky-white: #FAF9F6;
+      --obsidian-black: #0D0D0D;
+      --signal-orange: #FF5500;
+      --signal-orange-text: #C94100;
+      --success-green: #16A34A;
 
-      /* Hero theme: burnt-orange with dark type (7.4:1 contrast ratio, WCAG AA pass) */
-      --hero-bg: #ff5e2c;
-      --hero-ink: #190905;
-      --hero-ink-soft: #3d1b10;
-      --hero-tint: #fff6c0;
+      --hero-bg: var(--signal-orange);
+      --hero-ink: var(--obsidian-black);
+      --hero-ink-soft: #261209;
+      --hero-tint: var(--milky-white);
 
-      /* Dark theme defaults */
-      --dark-bg: #120e0c;
-      --dark-bg-elev: #1a1411;
-      --dark-bg-hover: #241c18;
-      --dark-ink: #fff6c0;
-      --dark-ink-soft: #d8cea0;
-      --dark-ink-dim: #948c66;
-      --dark-rule: #2e241e;
-      --dark-accent: #ff5e2c;
-      --dark-accent-glow: rgba(255, 94, 44, 0.25);
-      --dark-success: #27c93f;
+      --surface-bg: var(--milky-white);
+      --surface-elev: #FFFFFF;
+      --surface-subtle: #F2EFE9;
+      --surface-hover: #ECE7DF;
+      --surface-ink: var(--obsidian-black);
+      --surface-ink-soft: #363430;
+      --surface-ink-dim: #5F5B54;
+      --surface-rule: #DDD7CE;
+      --accent: var(--signal-orange);
+      --accent-link: var(--signal-orange-text);
+      --accent-soft: rgba(255, 85, 0, 0.10);
+
+      --sim-bg: var(--obsidian-black);
+      --sim-elev: #161616;
+      --sim-ink: var(--milky-white);
+      --sim-ink-soft: #D6D3CB;
+      --sim-ink-dim: #9B978F;
+      --sim-rule: #2A2A2A;
 
       --radius-sm: 6px;
       --radius-md: 12px;
@@ -96,89 +103,58 @@
       --radius-pill: 9999px;
 
       --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
-      --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
-
-      --max-line: 65ch;
-      --max-page: 1440px;
+      --max-page: 1400px;
     }
 
-    html.light {
-      --dark-bg: #faf7f2;
-      --dark-bg-elev: #ffffff;
-      --dark-bg-hover: #f2ede4;
-      --dark-ink: #1c1512;
-      --dark-ink-soft: #4a3c35;
-      --dark-ink-dim: #7a6b63;
-      --dark-rule: #e5ded4;
-      --dark-accent: #d64716;
-      --dark-accent-glow: rgba(214, 71, 22, 0.15);
+    html.dark {
+      --surface-bg: var(--obsidian-black);
+      --surface-elev: #151515;
+      --surface-subtle: #1C1C1C;
+      --surface-hover: #222222;
+      --surface-ink: var(--milky-white);
+      --surface-ink-soft: #D6D3CB;
+      --surface-ink-dim: #9B978F;
+      --surface-rule: #292929;
+      --accent-link: var(--signal-orange);
+      --accent-soft: rgba(255, 85, 0, 0.14);
     }
 
-    *, *::before, *::after {
-      box-sizing: border-box;
-    }
-
-    html, body {
-      margin: 0;
-      padding: 0;
-      scroll-behavior: smooth;
-    }
-
-    html {
-      color-scheme: light dark;
-    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; scroll-behavior: smooth; }
+    html { color-scheme: light dark; }
 
     body {
       font-family: "Geist", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       font-feature-settings: "ss01", "ss03", "cv11";
       -webkit-font-smoothing: antialiased;
       text-rendering: optimizeLegibility;
-      line-height: 1.45;
-      background: var(--dark-bg);
-      color: var(--dark-ink);
+      line-height: 1.5;
+      background: var(--surface-bg);
+      color: var(--surface-ink);
     }
 
-    img, video {
-      display: block;
-      max-width: 100%;
-      height: auto;
-    }
+    img, video { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; cursor: pointer; border: none; background: none; color: inherit; }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    button {
-      font: inherit;
-      cursor: pointer;
-      border: none;
-      background: none;
-    }
-
-    /* Accessibility Skip Link */
     .skip-link {
       position: absolute;
       top: -100px;
       left: 16px;
-      background: var(--hero-ink);
-      color: var(--hero-tint);
+      background: var(--obsidian-black);
+      color: var(--milky-white);
       padding: 10px 16px;
       border-radius: var(--radius-sm);
-      text-decoration: none;
       font-family: "Geist Mono", monospace;
       font-size: 13px;
-      font-weight: 500;
+      font-weight: 700;
       z-index: 9999;
       transition: top 180ms ease;
     }
-    .skip-link:focus {
-      top: 16px;
-      outline: 2px solid var(--dark-accent);
-    }
+    .skip-link:focus { top: 16px; outline: 2px solid var(--milky-white); }
 
     /* ============================================================
-       HERO SECTION (Burnt-Orange Field)
+       HERO (Signal Orange #FF5500 + Obsidian #0D0D0D + Milky White #FAF9F6)
        ============================================================ */
     .hero {
       min-height: 100svh;
@@ -187,9 +163,10 @@
       display: grid;
       grid-template-rows: auto 1fr auto;
       padding: clamp(20px, 3.5vw, 48px);
-      gap: clamp(36px, 4.5vw, 64px);
+      gap: clamp(32px, 4vw, 56px);
       position: relative;
       overflow: hidden;
+      border-bottom: 2px solid var(--obsidian-black);
     }
 
     .topbar {
@@ -204,12 +181,13 @@
       max-width: var(--max-page);
       margin: 0 auto;
       width: 100%;
+      flex-wrap: wrap;
     }
 
     .topbar-left {
       display: flex;
       align-items: center;
-      gap: 16px;
+      gap: 14px;
       flex-wrap: wrap;
     }
 
@@ -221,54 +199,48 @@
       align-items: center;
       gap: 6px;
     }
-
-    .topbar .mark .slash {
-      opacity: 0.5;
-    }
+    .topbar .mark .slash { opacity: 0.65; }
 
     .status-pill {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: var(--hero-ink);
-      color: var(--hero-tint);
-      padding: 4px 10px;
+      background: var(--obsidian-black);
+      color: var(--milky-white);
+      padding: 5px 12px;
       border-radius: var(--radius-pill);
       font-size: 11px;
-      font-weight: 500;
+      font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.04em;
     }
-
     .status-pill .pulse-dot {
       width: 6px;
       height: 6px;
       border-radius: 50%;
-      background: #27c93f;
+      background: #22C55E;
       animation: pulse-glow 2s infinite ease-in-out;
     }
-
     @keyframes pulse-glow {
-      0%, 100% { opacity: 0.4; transform: scale(1); }
+      0%, 100% { opacity: 0.45; transform: scale(1); }
       50% { opacity: 1; transform: scale(1.3); }
     }
 
     .topbar nav {
       display: flex;
       align-items: center;
-      gap: clamp(12px, 1.8vw, 24px);
+      gap: clamp(12px, 1.6vw, 22px);
       flex-wrap: wrap;
     }
-
     .topbar nav a {
-      opacity: 0.8;
-      transition: opacity 160ms var(--ease-out);
-      font-weight: 500;
+      font-weight: 600;
+      opacity: 0.88;
+      transition: opacity 150ms var(--ease-out);
     }
-    .topbar nav a:hover,
-    .topbar nav a:focus-visible {
+    .topbar nav a:hover, .topbar nav a:focus-visible {
       opacity: 1;
       text-decoration: underline;
+      text-underline-offset: 4px;
     }
 
     .topbar-actions {
@@ -281,16 +253,16 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 32px;
-      height: 32px;
+      width: 34px;
+      height: 34px;
       border-radius: 50%;
-      background: rgba(25, 9, 5, 0.12);
-      color: var(--hero-ink);
-      transition: background 160ms var(--ease-out), transform 160ms var(--ease-out);
+      background: rgba(13, 13, 13, 0.12);
+      color: var(--obsidian-black);
+      transition: background 150ms var(--ease-out), color 150ms var(--ease-out), transform 150ms var(--ease-out);
     }
     .icon-btn:hover {
-      background: var(--hero-ink);
-      color: var(--hero-tint);
+      background: var(--obsidian-black);
+      color: var(--milky-white);
       transform: translateY(-1px);
     }
 
@@ -298,39 +270,34 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 32px;
-      height: 32px;
+      width: 34px;
+      height: 34px;
       border-radius: 50%;
-      background: var(--hero-ink);
-      color: var(--hero-tint);
-      cursor: pointer;
-      transition: transform 160ms var(--ease-out);
+      background: var(--obsidian-black);
+      color: var(--milky-white);
+      transition: transform 150ms var(--ease-out);
     }
-    .theme-toggle-btn:hover {
-      transform: scale(1.08);
-    }
+    .theme-toggle-btn:hover { transform: scale(1.08); }
 
     .hero-main {
       display: grid;
       grid-template-columns: 1.15fr 0.85fr;
-      gap: clamp(32px, 4vw, 64px);
+      gap: clamp(32px, 4vw, 60px);
       align-items: center;
       max-width: var(--max-page);
       margin: 0 auto;
       width: 100%;
     }
     @media (max-width: 980px) {
-      .hero-main {
-        grid-template-columns: 1fr;
-      }
+      .hero-main { grid-template-columns: 1fr; }
     }
 
     .hero-tagline {
       font-family: "Geist Mono", monospace;
       font-size: 13px;
-      text-transform: lowercase;
-      letter-spacing: 0.02em;
-      opacity: 0.85;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      font-weight: 700;
       margin: 0 0 16px 0;
       display: flex;
       align-items: center;
@@ -338,84 +305,109 @@
     }
 
     .hero-headline {
-      font-size: clamp(40px, 5.8vw, 84px);
-      line-height: 0.95;
+      font-size: clamp(40px, 5.5vw, 80px);
+      line-height: 0.96;
       letter-spacing: -0.04em;
       font-weight: 900;
-      margin: 0 0 24px 0;
+      margin: 0 0 22px 0;
       text-transform: lowercase;
     }
     .hero-headline .emph {
-      font-style: italic;
-      text-decoration: underline;
-      text-decoration-thickness: 3px;
-      text-underline-offset: 6px;
+      background: var(--obsidian-black);
+      color: var(--milky-white);
+      padding: 0 0.12em;
+      border-radius: 4px;
+      display: inline-block;
     }
 
     .hero-sub {
-      font-size: clamp(17px, 1.6vw, 21px);
-      line-height: 1.4;
-      max-width: 52ch;
+      font-size: clamp(17px, 1.5vw, 20px);
+      line-height: 1.45;
+      max-width: 54ch;
       color: var(--hero-ink-soft);
-      margin: 0;
+      margin: 0 0 22px 0;
     }
-    .hero-sub strong {
-      color: var(--hero-ink);
+    .hero-sub strong { color: var(--obsidian-black); }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+    .hero-cta-dark {
+      background: var(--obsidian-black);
+      color: var(--milky-white);
+      font-family: "Geist Mono", monospace;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 11px 18px;
+      border-radius: var(--radius-sm);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform 150ms ease;
+    }
+    .hero-cta-dark:hover { transform: translateY(-1px); }
+    .hero-cta-ghost {
+      border: 1.5px solid var(--obsidian-black);
+      color: var(--obsidian-black);
+      background: rgba(250, 249, 246, 0.25);
+      font-family: "Geist Mono", monospace;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: background 150ms ease, color 150ms ease;
+    }
+    .hero-cta-ghost:hover {
+      background: var(--obsidian-black);
+      color: var(--milky-white);
     }
 
-    /* Simulator Tracer Card */
+    /* Simulator Card (Always Obsidian Black contrast anchor) */
     .hero-sim-card {
-      background: var(--dark-bg-elev);
-      color: var(--dark-ink);
-      border: 1px solid var(--dark-rule);
+      background: var(--sim-elev);
+      color: var(--sim-ink);
+      border: 1px solid var(--sim-rule);
       border-radius: var(--radius-lg);
-      padding: 24px;
-      box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.4);
+      padding: 22px;
+      box-shadow: 0 28px 60px -15px rgba(13, 13, 13, 0.45);
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 14px;
     }
-
     .sim-header {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      border-bottom: 1px solid var(--dark-rule);
-      padding-bottom: 12px;
+      border-bottom: 1px solid var(--sim-rule);
+      padding-bottom: 10px;
     }
-    .sim-dots {
-      display: flex;
-      gap: 6px;
-    }
-    .sim-dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-    }
-    .sim-dot.red { background: #ff5f56; }
-    .sim-dot.yellow { background: #ffbd2e; }
-    .sim-dot.green { background: #27c93f; }
-
+    .sim-dots { display: flex; gap: 6px; }
+    .sim-dot { width: 10px; height: 10px; border-radius: 50%; }
+    .sim-dot.red { background: #FF5F56; }
+    .sim-dot.yellow { background: #FFBD2E; }
+    .sim-dot.green { background: #27C93F; }
     .sim-title {
       font-family: "Geist Mono", monospace;
       font-size: 11px;
-      color: var(--dark-ink-dim);
-      text-transform: lowercase;
+      color: var(--sim-ink-dim);
     }
-
     .sim-audio-btn {
       font-family: "Geist Mono", monospace;
       font-size: 11px;
-      color: var(--dark-ink-dim);
-      cursor: pointer;
-      padding: 2px 6px;
+      color: var(--sim-ink-dim);
+      padding: 3px 8px;
       border-radius: var(--radius-sm);
-      border: 1px solid var(--dark-rule);
+      border: 1px solid var(--sim-rule);
     }
-
     .sim-query-box {
-      background: var(--dark-bg);
-      border: 1px solid var(--dark-rule);
+      background: var(--sim-bg);
+      border: 1px solid var(--sim-rule);
       border-radius: var(--radius-sm);
       padding: 10px 14px;
       display: flex;
@@ -425,51 +417,42 @@
     .sim-query-label {
       font-family: "Geist Mono", monospace;
       font-size: 10px;
-      color: var(--dark-ink-dim);
+      color: var(--sim-ink-dim);
       text-transform: uppercase;
       letter-spacing: 0.05em;
     }
     .sim-query-text {
-      font-size: 13px;
+      font-size: 12.5px;
       font-family: "Geist Mono", monospace;
-      color: var(--dark-accent);
-      font-weight: 600;
+      color: var(--signal-orange);
+      font-weight: 700;
     }
-
-    .sim-graph {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
+    .sim-graph { display: flex; flex-direction: column; gap: 7px; }
     .sim-step {
       display: flex;
       align-items: center;
       gap: 12px;
       padding: 8px 12px;
-      background: var(--dark-bg);
+      background: var(--sim-bg);
       border-radius: var(--radius-sm);
       border: 1px solid transparent;
-      transition: all 200ms ease;
+      transition: all 180ms ease;
     }
     .sim-step[data-state="active"] {
-      border-color: var(--dark-accent);
-      background: var(--dark-bg-hover);
+      border-color: var(--signal-orange);
+      background: #1F1713;
     }
-    .sim-step[data-state="success"] {
-      border-color: var(--dark-success);
-    }
+    .sim-step[data-state="success"] { border-color: #27C93F; }
     .sim-step[data-state="repair"] {
-      border-color: #ff9800;
-      background: rgba(255, 152, 0, 0.08);
+      border-color: #F59E0B;
+      background: rgba(245, 158, 11, 0.10);
     }
-
     .step-indicator {
       width: 22px;
       height: 22px;
       border-radius: 50%;
-      background: var(--dark-rule);
-      color: var(--dark-ink-dim);
+      background: var(--sim-rule);
+      color: var(--sim-ink-dim);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -478,63 +461,34 @@
       font-weight: 700;
       flex-shrink: 0;
     }
-    .sim-step[data-state="active"] .step-indicator {
-      background: var(--dark-accent);
-      color: #fff;
-    }
-    .sim-step[data-state="success"] .step-indicator {
-      background: var(--dark-success);
-      color: #fff;
-    }
-    .sim-step[data-state="repair"] .step-indicator {
-      background: #ff9800;
-      color: #000;
-    }
+    .sim-step[data-state="active"] .step-indicator { background: var(--signal-orange); color: var(--obsidian-black); }
+    .sim-step[data-state="success"] .step-indicator { background: #27C93F; color: var(--obsidian-black); }
+    .sim-step[data-state="repair"] .step-indicator { background: #F59E0B; color: var(--obsidian-black); }
+    .step-details { display: flex; flex-direction: column; gap: 2px; flex: 1; }
+    .step-name { display: flex; justify-content: space-between; font-size: 12px; font-weight: 600; }
+    .step-metric { font-family: "Geist Mono", monospace; font-size: 10px; color: var(--sim-ink-dim); }
+    .step-desc { font-size: 11px; color: var(--sim-ink-soft); }
 
-    .step-details {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-      flex: 1;
-    }
-    .step-name {
-      display: flex;
-      justify-content: space-between;
-      font-size: 12px;
-      font-weight: 600;
-    }
-    .step-metric {
-      font-family: "Geist Mono", monospace;
-      font-size: 10px;
-      color: var(--dark-ink-dim);
-    }
-    .step-desc {
-      font-size: 11px;
-      color: var(--dark-ink-soft);
-    }
-
-    .sim-controls {
-      display: flex;
-      gap: 8px;
-      margin-top: 4px;
-      flex-wrap: wrap;
-    }
+    .sim-controls { display: flex; gap: 8px; margin-top: 4px; flex-wrap: wrap; }
     .sim-trigger-btn {
       flex: 1;
       padding: 9px 12px;
-      background: var(--dark-accent);
-      color: #fff;
+      background: var(--signal-orange);
+      color: var(--obsidian-black);
       font-family: "Geist Mono", monospace;
       font-size: 11px;
       font-weight: 700;
       border-radius: var(--radius-sm);
-      transition: opacity 160ms ease;
     }
-    .sim-trigger-btn:hover { opacity: 0.9; }
+    .sim-trigger-btn:hover { opacity: 0.92; }
+    .sim-trigger-btn.alt {
+      background: #F59E0B;
+      color: var(--obsidian-black);
+    }
     .sim-reset-btn {
       padding: 9px 12px;
-      background: var(--dark-rule);
-      color: var(--dark-ink);
+      background: var(--sim-rule);
+      color: var(--sim-ink);
       font-family: "Geist Mono", monospace;
       font-size: 11px;
       border-radius: var(--radius-sm);
@@ -543,93 +497,62 @@
     /* Hero Foot */
     .hero-foot {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 32px;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
       max-width: var(--max-page);
       margin: 0 auto;
       width: 100%;
       align-items: start;
     }
-    @media (max-width: 840px) {
-      .hero-foot {
-        grid-template-columns: 1fr;
-      }
-    }
+    @media (max-width: 860px) { .hero-foot { grid-template-columns: 1fr; } }
 
-    .install-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
+    .install-stack { display: flex; flex-direction: column; gap: 8px; }
     .install-label {
       font-family: "Geist Mono", monospace;
       font-size: 11px;
+      font-weight: 700;
       color: var(--hero-ink-soft);
       text-transform: uppercase;
       letter-spacing: 0.04em;
     }
-
     .install {
-      background: var(--hero-ink);
-      color: var(--hero-tint);
-      padding: 11px 16px;
+      background: var(--obsidian-black);
+      color: var(--milky-white);
+      padding: 11px 14px;
       border-radius: var(--radius-sm);
       font-family: "Geist Mono", monospace;
-      font-size: 13px;
+      font-size: 12.5px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
       margin: 0;
-      position: relative;
     }
-    .install code {
-      font-family: inherit;
-      color: inherit;
-      overflow-x: auto;
-      white-space: nowrap;
-    }
-    .install .prompt {
-      color: var(--hero-bg);
-      margin-right: 6px;
-    }
+    .install code { font-family: inherit; color: inherit; overflow-x: auto; white-space: nowrap; }
+    .install .prompt { color: var(--signal-orange); margin-right: 6px; }
     .copy-wrap .copy {
-      background: rgba(255, 246, 192, 0.15);
-      color: var(--hero-tint);
+      background: rgba(250, 249, 246, 0.16);
+      color: var(--milky-white);
       font-family: "Geist Mono", monospace;
       font-size: 11px;
-      padding: 4px 8px;
+      padding: 4px 9px;
       border-radius: var(--radius-sm);
-      transition: background 160ms ease;
+      flex-shrink: 0;
     }
-    .copy-wrap .copy:hover {
-      background: rgba(255, 246, 192, 0.3);
-    }
-    .copy-wrap .copy[data-state="copied"] {
-      background: var(--dark-success);
-      color: #fff;
-    }
+    .copy-wrap .copy:hover { background: rgba(250, 249, 246, 0.28); }
+    .copy-wrap .copy[data-state="copied"] { background: #22C55E; color: var(--obsidian-black); font-weight: 700; }
 
     .hlb-card {
-      background: rgba(25, 9, 5, 0.08);
-      border: 1px solid rgba(25, 9, 5, 0.15);
+      background: var(--milky-white);
+      color: var(--obsidian-black);
+      border: 2px solid var(--obsidian-black);
       border-radius: var(--radius-md);
       padding: 20px 24px;
+      box-shadow: 6px 6px 0 var(--obsidian-black);
     }
-    .hlb-title {
-      font-size: 16px;
-      font-weight: 700;
-      margin: 0 0 8px 0;
-    }
-    .hlb-title em {
-      font-style: italic;
-    }
-    .hlb-copy {
-      font-size: 13px;
-      color: var(--hero-ink-soft);
-      line-height: 1.45;
-      margin: 0 0 12px 0;
-    }
+    .hlb-title { font-size: 17px; font-weight: 800; margin: 0 0 8px 0; }
+    .hlb-title em { font-style: italic; color: var(--signal-orange-text); }
+    .hlb-copy { font-size: 13.5px; color: #2E2C28; line-height: 1.5; margin: 0 0 12px 0; }
     .hlb-facts {
       list-style: none;
       padding: 0;
@@ -639,50 +562,41 @@
       gap: 8px 16px;
       font-family: "Geist Mono", monospace;
       font-size: 11px;
-      font-weight: 600;
+      font-weight: 700;
     }
-    .hlb-facts li::before {
-      content: "• ";
-      color: var(--hero-ink);
-    }
+    .hlb-facts li::before { content: "■ "; color: var(--signal-orange); }
 
     /* ============================================================
-       VIDEO SECTION (#launch-video)
+       VIDEO SECTION (Obsidian Black Contrast Band)
        ============================================================ */
     .video-section {
-      background: var(--dark-bg);
-      padding: clamp(60px, 8vw, 100px) clamp(20px, 3.5vw, 48px);
-      border-bottom: 1px solid var(--dark-rule);
+      background: var(--obsidian-black);
+      color: var(--milky-white);
+      padding: clamp(56px, 7vw, 96px) clamp(20px, 3.5vw, 48px);
+      border-bottom: 1px solid #262626;
     }
-    .video-inner {
-      max-width: var(--max-page);
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      gap: 32px;
-    }
+    .video-inner { max-width: var(--max-page); margin: 0 auto; display: flex; flex-direction: column; gap: 28px; }
+    .video-section .section-eyebrow { color: var(--signal-orange); }
+    .video-section .section-title em { color: var(--signal-orange); }
+    .video-section .section-desc { color: #CFCBC2; }
     .video-card {
-      background: var(--dark-bg-elev);
-      border: 1px solid var(--dark-rule);
+      background: #141414;
+      border: 1px solid #2A2A2A;
       border-radius: var(--radius-lg);
       overflow: hidden;
-      max-width: 920px;
-      box-shadow: 0 24px 48px -12px rgba(0,0,0,0.5);
+      max-width: 940px;
+      box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.6);
     }
     .video-frame {
       position: relative;
-      aspect-ratio: 16/9;
-      background: #0a0806;
+      aspect-ratio: 16 / 9;
+      background: #080808;
       display: flex;
       align-items: center;
       justify-content: center;
       overflow: hidden;
     }
-    .video-frame video {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
+    .video-frame video { width: 100%; height: 100%; object-fit: cover; }
     .video-coming-soon {
       position: absolute;
       inset: 0;
@@ -691,29 +605,25 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      background: linear-gradient(135deg, rgba(18, 14, 12, 0.92) 0%, rgba(26, 20, 17, 0.95) 100%);
+      background: rgba(13, 13, 13, 0.85);
       pointer-events: none;
     }
     .coming-soon-label {
       font-family: "Geist Mono", monospace;
-      font-size: clamp(14px, 2vw, 18px);
-      color: var(--dark-accent);
-      letter-spacing: 0.04em;
+      font-size: 16px;
+      color: var(--signal-orange);
       font-weight: 700;
     }
-    .coming-soon-sub {
-      font-family: "Geist Mono", monospace;
-      font-size: 12px;
-      color: var(--dark-ink-dim);
-    }
+    .coming-soon-sub { font-family: "Geist Mono", monospace; font-size: 12px; color: #A8A39A; }
     .video-controls {
       padding: 14px 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      background: var(--dark-bg-elev);
-      border-top: 1px solid var(--dark-rule);
+      flex-wrap: wrap;
+      background: #141414;
+      border-top: 1px solid #2A2A2A;
     }
     .vid-sound-btn {
       display: inline-flex;
@@ -721,380 +631,347 @@
       gap: 8px;
       font-family: "Geist Mono", monospace;
       font-size: 12px;
-      color: var(--dark-ink-dim);
-      background: none;
-      border: 1px solid var(--dark-rule);
+      color: #D6D3CB;
+      border: 1px solid #333333;
       border-radius: var(--radius-pill);
       padding: 6px 14px;
-      cursor: pointer;
-      transition: all 160ms ease;
     }
-    .vid-sound-btn:hover, .vid-sound-btn:focus-visible {
-      color: var(--dark-accent);
-      border-color: var(--dark-accent);
-    }
-    .vid-sound-btn[aria-pressed="true"] {
-      color: var(--dark-accent);
-      border-color: var(--dark-accent);
-      background: rgba(255, 94, 44, 0.1);
+    .vid-sound-btn:hover, .vid-sound-btn[aria-pressed="true"] {
+      color: var(--signal-orange);
+      border-color: var(--signal-orange);
     }
     .video-caption {
       font-family: "Geist Mono", monospace;
-      font-size: 11px;
-      color: var(--dark-ink-dim);
+      font-size: 12px;
+      color: #A8A39A;
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      flex-wrap: wrap;
     }
+    .video-caption a { color: var(--signal-orange); text-decoration: underline; }
+
     @media (prefers-reduced-motion: reduce) {
       #launch-vid { display: none; }
-      .video-coming-soon { position: static; background: none; }
+      .video-coming-soon { position: static; background: none; padding: 48px 20px; }
     }
 
     /* ============================================================
-       SECTION COMMON STYLES
+       COMMON SECTIONS (Milky White #FAF9F6 editorial default)
        ============================================================ */
     .section {
-      padding: clamp(60px, 8vw, 120px) clamp(20px, 3.5vw, 48px);
+      padding: clamp(56px, 7vw, 104px) clamp(20px, 3.5vw, 48px);
       max-width: var(--max-page);
       margin: 0 auto;
       width: 100%;
     }
-    .section-head {
-      margin-bottom: clamp(36px, 5vw, 64px);
-    }
+    .section-divider { border-bottom: 1px solid var(--surface-rule); }
+    .section-head { margin-bottom: clamp(28px, 4vw, 48px); }
     .section-eyebrow {
       font-family: "Geist Mono", monospace;
       font-size: 12px;
-      color: var(--dark-accent);
+      font-weight: 700;
+      color: var(--accent-link);
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      margin: 0 0 10px 0;
+      margin: 0 0 8px 0;
     }
     .section-title {
-      font-size: clamp(32px, 5vw, 68px);
+      font-size: clamp(30px, 4.4vw, 58px);
       letter-spacing: -0.03em;
       font-weight: 900;
-      margin: 0 0 14px 0;
+      margin: 0 0 12px 0;
       text-transform: lowercase;
     }
-    .section-title em {
-      font-style: italic;
-      color: var(--dark-accent);
-    }
+    .section-title em { font-style: italic; color: var(--accent-link); }
     .section-desc {
-      font-size: clamp(16px, 1.4vw, 19px);
-      color: var(--dark-ink-soft);
-      max-width: 60ch;
+      font-size: clamp(15.5px, 1.3vw, 18px);
+      color: var(--surface-ink-soft);
+      max-width: 65ch;
       margin: 0;
-      line-height: 1.45;
+      line-height: 1.5;
     }
 
-    /* ============================================================
-       PROTOTYPE -> PRODUCTION VISUAL SECTION
-       ============================================================ */
-    .p2p-section {
-      border-bottom: 1px solid var(--dark-rule);
-    }
-    .p2p-grid {
-      margin: 0;
-      padding: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
+    /* Prototype -> Production */
+    .p2p-grid { margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
     .p2p-row {
       display: grid;
       grid-template-columns: 1fr auto 1.2fr;
       align-items: center;
-      gap: 24px;
-      padding: 20px 28px;
-      background: var(--dark-bg-elev);
+      gap: 20px;
+      padding: 18px 24px;
+      background: var(--surface-elev);
       border-radius: var(--radius-sm);
-      border: 1px solid var(--dark-rule);
-      transition: border-color 200ms ease, background 200ms ease;
+      border: 1px solid var(--surface-rule);
+      transition: border-color 180ms ease;
     }
-    .p2p-row:hover {
-      border-color: var(--dark-accent);
-      background: var(--dark-bg-hover);
-    }
-    .p2p-from {
-      font-size: 15px;
-      color: var(--dark-ink-dim);
-      font-weight: 500;
-      text-align: right;
-    }
-    .p2p-arrow {
-      color: var(--dark-accent);
-      font-size: 20px;
-      font-weight: 900;
-      text-align: center;
-      flex-shrink: 0;
-      font-family: "Geist Mono", monospace;
-    }
-    .p2p-to {
-      font-size: 15px;
-      color: var(--dark-ink);
-      font-weight: 600;
-      margin: 0;
-    }
+    .p2p-row:hover { border-color: var(--accent); }
+    .p2p-from { font-size: 15px; color: var(--surface-ink-dim); font-weight: 500; text-align: right; }
+    .p2p-arrow { color: var(--accent-link); font-size: 18px; font-weight: 900; font-family: "Geist Mono", monospace; }
+    .p2p-to { font-size: 15px; color: var(--surface-ink); font-weight: 700; margin: 0; }
     @media (max-width: 720px) {
-      .p2p-row {
-        grid-template-columns: 1fr;
-        gap: 6px;
-        text-align: left;
-        padding: 16px 20px;
-      }
+      .p2p-row { grid-template-columns: 1fr; gap: 6px; text-align: left; padding: 14px 18px; }
       .p2p-from { text-align: left; }
-      .p2p-arrow { text-align: left; transform: rotate(90deg); width: 20px; }
+      .p2p-arrow { transform: rotate(90deg); width: 20px; }
     }
 
-    /* ============================================================
-       MODELS SECTION
-       ============================================================ */
-    .spotlight-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 24px;
-    }
-    @media (max-width: 860px) {
-      .spotlight-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .spotlight-card {
-      background: var(--dark-bg-elev);
-      border: 1px solid var(--dark-rule);
-      border-radius: var(--radius-md);
-      padding: 28px;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-      transition: border-color 200ms ease;
-    }
-    .spotlight-card:hover {
-      border-color: var(--dark-accent);
-    }
-    .card-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-    .card-cmd {
-      font-family: "Geist Mono", monospace;
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--dark-ink);
-    }
-    .card-badge {
-      font-family: "Geist Mono", monospace;
-      font-size: 11px;
-      background: rgba(255, 94, 44, 0.12);
-      color: var(--dark-accent);
-      padding: 3px 10px;
-      border-radius: var(--radius-pill);
-      font-weight: 600;
-    }
-    .card-summary {
-      font-size: 14px;
-      color: var(--dark-ink-soft);
-      line-height: 1.5;
-      margin: 0;
-      flex-grow: 1;
-    }
-    .tech-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-    .tech-pill {
-      font-family: "Geist Mono", monospace;
-      font-size: 10px;
-      background: var(--dark-bg);
-      border: 1px solid var(--dark-rule);
-      color: var(--dark-ink-dim);
-      padding: 3px 8px;
-      border-radius: var(--radius-sm);
-    }
-    .card-install .install {
-      background: var(--dark-bg);
-      border: 1px solid var(--dark-rule);
-      color: var(--dark-ink);
-    }
-    .card-install .install .prompt {
-      color: var(--dark-accent);
-    }
-    .card-install .copy-wrap .copy {
-      background: var(--dark-rule);
-      color: var(--dark-ink);
-    }
-    .card-link-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding-top: 8px;
-      border-top: 1px solid var(--dark-rule);
-      font-family: "Geist Mono", monospace;
-      font-size: 12px;
-    }
-    .card-link-bar a {
-      color: var(--dark-accent);
-      font-weight: 600;
-    }
-    .card-link-bar a:hover {
-      text-decoration: underline;
-    }
-
-    /* ============================================================
-       FLAGSHIP SYSTEMS GALLERY
-       ============================================================ */
-    .filter-bar {
-      display: flex;
-      gap: 8px;
-      margin-bottom: 28px;
-      flex-wrap: wrap;
-    }
+    /* Flagship Gallery (Bucket 1 — 10 Cards) */
+    .filter-bar { display: flex; gap: 8px; margin-bottom: 24px; flex-wrap: wrap; }
     .filter-btn {
       font-family: "Geist Mono", monospace;
       font-size: 12px;
-      padding: 6px 14px;
+      font-weight: 600;
+      padding: 7px 14px;
       border-radius: var(--radius-pill);
-      background: var(--dark-bg-elev);
-      border: 1px solid var(--dark-rule);
-      color: var(--dark-ink-soft);
-      cursor: pointer;
-      transition: all 160ms ease;
+      background: var(--surface-elev);
+      border: 1px solid var(--surface-rule);
+      color: var(--surface-ink-soft);
+      transition: all 150ms ease;
     }
-    .filter-btn:hover {
-      color: var(--dark-ink);
-      border-color: var(--dark-accent);
-    }
+    .filter-btn:hover { border-color: var(--accent); color: var(--surface-ink); }
     .filter-btn[data-active="true"] {
-      background: var(--dark-accent);
-      color: #fff;
-      border-color: var(--dark-accent);
+      background: var(--obsidian-black);
+      color: var(--milky-white);
+      border-color: var(--obsidian-black);
+    }
+    html.dark .filter-btn[data-active="true"] {
+      background: var(--signal-orange);
+      color: var(--obsidian-black);
+      border-color: var(--signal-orange);
     }
 
     .gallery-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 20px;
     }
-    @media (max-width: 1040px) {
-      .gallery-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-    @media (max-width: 680px) {
-      .gallery-grid {
-        grid-template-columns: 1fr;
-      }
-    }
+    @media (max-width: 820px) { .gallery-grid { grid-template-columns: 1fr; } }
 
     .gallery-card {
-      background: var(--dark-bg-elev);
-      border: 1px solid var(--dark-rule);
+      background: var(--surface-elev);
+      border: 1px solid var(--surface-rule);
       border-radius: var(--radius-md);
       padding: 24px;
       display: flex;
       flex-direction: column;
       gap: 12px;
-      transition: border-color 200ms ease, transform 200ms ease;
+      transition: border-color 180ms ease, transform 180ms ease;
     }
-    .gallery-card:hover {
-      border-color: var(--dark-accent);
-      transform: translateY(-2px);
-    }
-    .gallery-card-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
+    .gallery-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .gallery-card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
     .gallery-num {
       font-family: "Geist Mono", monospace;
       font-size: 11px;
-      color: var(--dark-accent);
+      color: var(--accent-link);
       font-weight: 700;
     }
-    .private-badge {
+    .status-badge {
       display: inline-flex;
       align-items: center;
       gap: 6px;
       font-family: "Geist Mono", monospace;
-      font-size: 10px;
-      font-weight: 600;
-      color: var(--dark-ink-dim);
-      background: var(--dark-bg);
-      border: 1px solid var(--dark-rule);
-      border-radius: var(--radius-pill);
-      padding: 3px 8px;
-      letter-spacing: 0.02em;
-    }
-    .public-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-family: "Geist Mono", monospace;
-      font-size: 10px;
-      font-weight: 600;
-      color: var(--dark-success);
-      background: rgba(39, 201, 63, 0.08);
-      border: 1px solid rgba(39, 201, 63, 0.2);
-      border-radius: var(--radius-pill);
-      padding: 3px 8px;
-    }
-    .gallery-card-title {
-      font-size: 18px;
+      font-size: 10.5px;
       font-weight: 700;
-      margin: 0;
-      color: var(--dark-ink);
+      color: var(--surface-ink);
+      background: var(--surface-subtle);
+      border: 1px solid var(--surface-rule);
+      border-radius: var(--radius-pill);
+      padding: 3px 10px;
     }
-    .gallery-card-desc {
-      font-size: 13px;
-      color: var(--dark-ink-soft);
-      line-height: 1.45;
-      margin: 0;
-      flex-grow: 1;
+    .gallery-card-title { font-size: 20px; font-weight: 800; margin: 0; color: var(--surface-ink); }
+    .gallery-card-desc { font-size: 14px; color: var(--surface-ink-soft); line-height: 1.5; margin: 0; flex-grow: 1; }
+    .tech-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tech-pill {
+      font-family: "Geist Mono", monospace;
+      font-size: 10.5px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--surface-rule);
+      color: var(--surface-ink-soft);
+      padding: 3px 8px;
+      border-radius: var(--radius-sm);
     }
     .gallery-card-foot {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
+      flex-wrap: wrap;
       padding-top: 12px;
-      border-top: 1px solid var(--dark-rule);
+      border-top: 1px solid var(--surface-rule);
+      font-family: "Geist Mono", monospace;
+      font-size: 11.5px;
+    }
+    .gallery-links { display: flex; gap: 12px; flex-wrap: wrap; }
+    .gallery-links a { color: var(--accent-link); font-weight: 700; }
+    .gallery-links a:hover { text-decoration: underline; }
+    .inspect-btn {
+      color: var(--surface-ink);
+      font-weight: 700;
+      font-size: 11.5px;
+      padding: 4px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--surface-rule);
+      background: var(--surface-subtle);
+    }
+    .inspect-btn:hover { border-color: var(--accent); color: var(--accent-link); }
+
+    /* Secondary Table (Bucket 2 — 14 Repos) */
+    .secondary-table-wrap {
+      overflow-x: auto;
+      background: var(--surface-elev);
+      border: 1px solid var(--surface-rule);
+      border-radius: var(--radius-md);
+    }
+    table.sec-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      text-align: left;
+    }
+    table.sec-table th {
       font-family: "Geist Mono", monospace;
       font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--surface-ink-dim);
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--surface-rule);
+      background: var(--surface-subtle);
     }
-    .gallery-card-foot a {
-      color: var(--dark-accent);
-      font-weight: 600;
+    table.sec-table td {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--surface-rule);
+      vertical-align: top;
+      color: var(--surface-ink-soft);
     }
-    .inspect-btn {
-      color: var(--dark-ink-dim);
-      cursor: pointer;
-      font-size: 11px;
-    }
-    .inspect-btn:hover {
-      color: var(--dark-ink);
-      text-decoration: underline;
+    table.sec-table tr:last-child td { border-bottom: none; }
+    table.sec-table a { color: var(--accent-link); font-weight: 700; }
+    table.sec-table a:hover { text-decoration: underline; }
+    .cat-tag {
+      font-family: "Geist Mono", monospace;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: var(--radius-pill);
+      background: var(--accent-soft);
+      color: var(--accent-link);
+      white-space: nowrap;
+      display: inline-block;
     }
 
-    /* ============================================================
-       RESEARCH & EXPERIENCE
-       ============================================================ */
+    /* Packages Grid */
+    .pkg-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    @media (max-width: 980px) { .pkg-grid { grid-template-columns: 1fr; } }
+    .pkg-card {
+      background: var(--surface-elev);
+      border: 1px solid var(--surface-rule);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .pkg-card h3 { margin: 0; font-size: 16px; font-weight: 800; }
+    .pkg-card pre.install {
+      background: var(--obsidian-black);
+      color: var(--milky-white);
+      font-size: 11.5px;
+    }
+    .pkg-list {
+      margin: 0;
+      padding-left: 18px;
+      font-family: "Geist Mono", monospace;
+      font-size: 12px;
+      color: var(--surface-ink-soft);
+      line-height: 1.65;
+    }
+    .pkg-list a { color: var(--accent-link); font-weight: 700; }
+
+    /* Models Grid */
+    .spotlight-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    @media (max-width: 860px) { .spotlight-grid { grid-template-columns: 1fr; } }
+    .spotlight-card {
+      background: var(--surface-elev);
+      border: 1px solid var(--surface-rule);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: border-color 180ms ease;
+    }
+    .spotlight-card:hover { border-color: var(--accent); }
+    .card-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+    .card-cmd { font-family: "Geist Mono", monospace; font-size: 15px; font-weight: 800; }
+    .card-badge {
+      font-family: "Geist Mono", monospace;
+      font-size: 11px;
+      background: var(--accent-soft);
+      color: var(--accent-link);
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+      font-weight: 700;
+    }
+    .card-summary { font-size: 14px; color: var(--surface-ink-soft); line-height: 1.5; margin: 0; flex-grow: 1; }
+    .card-install .install { background: var(--obsidian-black); color: var(--milky-white); }
+    .card-link-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 10px;
+      border-top: 1px solid var(--surface-rule);
+      font-family: "Geist Mono", monospace;
+      font-size: 12px;
+    }
+    .card-link-bar a { color: var(--accent-link); font-weight: 700; }
+    .card-link-bar a:hover { text-decoration: underline; }
+
+    /* Research & Timeline */
+    .research-card {
+      background: var(--surface-elev);
+      border: 1px solid var(--surface-rule);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    .research-badge {
+      align-self: flex-start;
+      font-family: "Geist Mono", monospace;
+      font-size: 11px;
+      color: var(--accent-link);
+      background: var(--accent-soft);
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+      font-weight: 700;
+    }
+    .research-title { font-size: 19px; font-weight: 800; margin: 0; }
+    .research-citation { font-size: 14px; color: var(--surface-ink-soft); line-height: 1.5; margin: 0; }
+    .research-doi-link {
+      font-family: "Geist Mono", monospace;
+      font-size: 12.5px;
+      color: var(--accent-link);
+      font-weight: 700;
+      display: inline-flex;
+      gap: 6px;
+    }
+    .research-doi-link:hover { text-decoration: underline; }
+
     .timeline {
       display: flex;
       flex-direction: column;
       gap: 24px;
-      border-left: 2px solid var(--dark-rule);
+      border-left: 2px solid var(--surface-rule);
       padding-left: 24px;
-      margin-left: 12px;
+      margin-left: 10px;
     }
-    .timeline-item {
-      position: relative;
-    }
+    .timeline-item { position: relative; }
     .timeline-item::before {
       content: "";
       position: absolute;
@@ -1103,127 +980,42 @@
       width: 12px;
       height: 12px;
       border-radius: 50%;
-      background: var(--dark-accent);
-      border: 2px solid var(--dark-bg);
+      background: var(--signal-orange);
+      border: 2px solid var(--surface-bg);
     }
-    .timeline-title {
-      font-size: 16px;
-      font-weight: 700;
-      color: var(--dark-ink);
-      margin: 0 0 4px 0;
-    }
-    .timeline-meta {
-      font-family: "Geist Mono", monospace;
-      font-size: 12px;
-      color: var(--dark-accent);
-      margin-bottom: 8px;
-    }
-    .timeline-bullets {
-      margin: 0;
-      padding-left: 18px;
-      font-size: 14px;
-      color: var(--dark-ink-soft);
-      line-height: 1.5;
-    }
-    .timeline-bullets li {
-      margin-bottom: 6px;
-    }
+    .timeline-title { font-size: 17px; font-weight: 800; margin: 0 0 4px 0; }
+    .timeline-meta { font-family: "Geist Mono", monospace; font-size: 12px; color: var(--accent-link); font-weight: 700; margin-bottom: 8px; }
+    .timeline-bullets { margin: 0; padding-left: 18px; font-size: 14px; color: var(--surface-ink-soft); line-height: 1.55; }
+    .timeline-bullets li { margin-bottom: 6px; }
 
-    .research-card {
-      background: var(--dark-bg-elev);
-      border: 1px solid var(--dark-rule);
-      border-radius: var(--radius-md);
-      padding: 24px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      margin-bottom: 24px;
-    }
-    .research-badge {
-      align-self: flex-start;
-      font-family: "Geist Mono", monospace;
-      font-size: 11px;
-      color: var(--dark-accent);
-      background: rgba(255, 94, 44, 0.1);
-      padding: 3px 10px;
-      border-radius: var(--radius-pill);
-      font-weight: 700;
-    }
-    .research-title {
-      font-size: 18px;
-      font-weight: 700;
-      margin: 0;
-      color: var(--dark-ink);
-    }
-    .research-citation {
-      font-size: 13px;
-      color: var(--dark-ink-soft);
-      line-height: 1.45;
-      margin: 0;
-    }
-    .research-doi-link {
-      font-family: "Geist Mono", monospace;
-      font-size: 12px;
-      color: var(--dark-accent);
-      font-weight: 600;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .research-doi-link:hover {
-      text-decoration: underline;
-    }
-
-    /* Certifications Grid */
-    .certs-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 16px;
-    }
-    @media (max-width: 900px) {
-      .certs-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (max-width: 560px) {
-      .certs-grid { grid-template-columns: 1fr; }
-    }
+    .certs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    @media (max-width: 900px) { .certs-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .certs-grid { grid-template-columns: 1fr; } }
     .cert-card {
-      background: var(--dark-bg-elev);
-      border: 1px solid var(--dark-rule);
+      background: var(--surface-elev);
+      border: 1px solid var(--surface-rule);
       border-radius: var(--radius-sm);
       padding: 16px;
       display: flex;
       flex-direction: column;
       gap: 4px;
     }
-    .cert-name {
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--dark-ink);
-    }
-    .cert-issuer {
-      font-family: "Geist Mono", monospace;
-      font-size: 11px;
-      color: var(--dark-ink-dim);
-    }
+    .cert-name { font-size: 13.5px; font-weight: 700; }
+    .cert-issuer { font-family: "Geist Mono", monospace; font-size: 11px; color: var(--surface-ink-dim); }
 
     /* ============================================================
-       OUTRO & FOOTER (Burnt-Orange Field)
+       OUTRO FOOTER (Signal Orange #FF5500 + Obsidian #0D0D0D)
        ============================================================ */
     .outro {
-      background: var(--hero-bg);
-      color: var(--hero-ink);
-      padding: clamp(60px, 8vw, 100px) clamp(20px, 3.5vw, 48px);
+      background: var(--signal-orange);
+      color: var(--obsidian-black);
+      padding: clamp(56px, 7vw, 96px) clamp(20px, 3.5vw, 48px);
+      border-top: 2px solid var(--obsidian-black);
     }
-    .outro-inner {
-      max-width: var(--max-page);
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      gap: 40px;
-    }
+    .outro-inner { max-width: var(--max-page); margin: 0 auto; display: flex; flex-direction: column; gap: 36px; }
     .outro-headline {
-      font-size: clamp(48px, 8vw, 110px);
-      line-height: 0.9;
+      font-size: clamp(44px, 7.5vw, 100px);
+      line-height: 0.92;
       letter-spacing: -0.04em;
       font-weight: 900;
       margin: 0;
@@ -1231,72 +1023,39 @@
     }
     .outro-headline em {
       font-style: italic;
-      background: var(--hero-ink);
-      color: var(--hero-bg);
-      padding: 0 0.08em;
-      border-radius: 2px;
+      background: var(--obsidian-black);
+      color: var(--milky-white);
+      padding: 0 0.1em;
+      border-radius: 4px;
     }
-    .outro-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 40px;
-      align-items: center;
-    }
-    @media (max-width: 800px) {
-      .outro-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-    .outro-copy {
-      font-size: clamp(17px, 1.6vw, 22px);
-      line-height: 1.35;
-      color: var(--hero-ink-soft);
-      margin: 0;
-    }
-    .outro-copy strong {
-      color: var(--hero-ink);
-    }
-    .outro-actions {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
+    .outro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; }
+    @media (max-width: 800px) { .outro-grid { grid-template-columns: 1fr; } }
+    .outro-copy { font-size: clamp(16px, 1.5vw, 20px); line-height: 1.4; color: var(--hero-ink-soft); margin: 0; }
+    .outro-copy strong { color: var(--obsidian-black); }
+    .outro-actions { display: flex; flex-direction: column; gap: 14px; }
     .btn-primary {
-      background: var(--hero-ink);
-      color: var(--hero-tint);
+      background: var(--obsidian-black);
+      color: var(--milky-white);
       font-family: "Geist Mono", monospace;
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 700;
-      padding: 14px 24px;
+      padding: 14px 22px;
       border-radius: var(--radius-md);
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 10px;
-      transition: transform 160ms ease, background 160ms ease;
+      transition: transform 150ms ease;
     }
-    .btn-primary:hover {
-      transform: translateY(-2px);
-      background: #000;
-    }
-    .social-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      font-family: "Geist Mono", monospace;
-      font-size: 12px;
-    }
+    .btn-primary:hover { transform: translateY(-2px); }
+    .social-links { display: flex; flex-wrap: wrap; gap: 8px; font-family: "Geist Mono", monospace; font-size: 12px; }
     .social-links a {
       padding: 7px 12px;
-      background: rgba(25, 9, 5, 0.1);
+      background: rgba(13, 13, 13, 0.12);
       border-radius: var(--radius-sm);
-      font-weight: 600;
-      transition: background 160ms ease;
+      font-weight: 700;
     }
-    .social-links a:hover {
-      background: var(--hero-ink);
-      color: var(--hero-tint);
-    }
+    .social-links a:hover { background: var(--obsidian-black); color: var(--milky-white); }
     .colophon {
       display: flex;
       justify-content: space-between;
@@ -1304,43 +1063,37 @@
       font-family: "Geist Mono", monospace;
       font-size: 12px;
       color: var(--hero-ink-soft);
-      border-top: 1px solid rgba(25, 9, 5, 0.18);
-      padding-top: 24px;
+      border-top: 1px solid rgba(13, 13, 13, 0.22);
+      padding-top: 22px;
       flex-wrap: wrap;
       gap: 12px;
     }
-    .colophon a {
-      text-decoration: underline;
-    }
+    .colophon a { text-decoration: underline; font-weight: 700; }
 
-    /* Modal Dialog */
+    /* Modal */
     dialog.system-modal {
-      background: var(--dark-bg-elev);
-      color: var(--dark-ink);
-      border: 1px solid var(--dark-rule);
+      background: var(--surface-elev);
+      color: var(--surface-ink);
+      border: 2px solid var(--obsidian-black);
       border-radius: var(--radius-lg);
       padding: 28px;
-      max-width: 600px;
-      width: 90%;
-      box-shadow: 0 40px 100px -20px rgba(0,0,0,0.8);
+      max-width: 620px;
+      width: 92%;
+      box-shadow: 0 32px 80px -16px rgba(13, 13, 13, 0.65);
     }
-    dialog.system-modal::backdrop {
-      background: rgba(0, 0, 0, 0.75);
-      backdrop-filter: blur(6px);
-    }
-    dialog.system-modal form {
-      display: flex;
-      justify-content: flex-end;
-      margin-top: 20px;
-    }
+    dialog.system-modal::backdrop { background: rgba(13, 13, 13, 0.72); backdrop-filter: blur(5px); }
+    dialog.system-modal form { display: flex; justify-content: flex-end; margin-top: 20px; }
     .modal-close-btn {
       font-family: "Geist Mono", monospace;
       font-size: 12px;
-      padding: 8px 16px;
-      background: var(--dark-accent);
-      color: #fff;
+      font-weight: 700;
+      padding: 8px 18px;
+      background: var(--signal-orange);
+      color: var(--obsidian-black);
       border-radius: var(--radius-sm);
     }
+    .modal-kv { margin: 0 0 10px 0; font-size: 14px; color: var(--surface-ink-soft); line-height: 1.55; }
+    .modal-kv strong { color: var(--surface-ink); }
   </style>
 </head>
 <body>
@@ -1353,29 +1106,29 @@
     <div class="topbar">
       <div class="topbar-left">
         <span class="mark"><span class="slash">/</span>sandeep-hipparagi</span>
-        <span class="status-pill"><span class="pulse-dot"></span> Founder @ BluePatterns AI</span>
+        <span class="status-pill"><span class="pulse-dot"></span> Founder · BluePatterns AI</span>
       </div>
       <nav aria-label="primary">
         <a href="#launch-video">video</a>
-        <a href="#proto-to-prod">transformation</a>
+        <a href="#systems">flagships</a>
+        <a href="#secondary">secondary</a>
+        <a href="#packages">packages</a>
         <a href="#models">models</a>
-        <a href="#systems">systems</a>
         <a href="#research">research</a>
-        <a href="#experience">experience</a>
         <a href="#contact">contact</a>
       </nav>
       <div class="topbar-actions">
-        <a class="icon-btn" href="https://github.com/Sandeep-Hipparagi" target="_blank" rel="noopener" aria-label="GitHub Profile" title="GitHub">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+        <a class="icon-btn" href="https://github.com/Sandeep-Hipparagi" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" title="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
         </a>
-        <a class="icon-btn" href="https://linkedin.com/in/sandeep-hipparagi/" target="_blank" rel="noopener" aria-label="LinkedIn Profile" title="LinkedIn">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+        <a class="icon-btn" href="https://linkedin.com/in/sandeep-hipparagi/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" title="LinkedIn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
         </a>
-        <a class="icon-btn" href="https://huggingface.co/Sandeep4235" target="_blank" rel="noopener" aria-label="Hugging Face Profile" title="Hugging Face">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 14.5c0 .28-.22.5-.5.5s-.5-.22-.5-.5v-3c0-.28.22-.5.5-.5s.5.22.5.5v3zm-4-3c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5zm6 0c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5z"/></svg>
+        <a class="icon-btn" href="https://huggingface.co/Sandeep4235" target="_blank" rel="noopener noreferrer" aria-label="Hugging Face Profile" title="Hugging Face">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 14.5c0 .28-.22.5-.5.5s-.5-.22-.5-.5v-3c0-.28.22-.5.5-.5s.5.22.5.5v3zm-4-3c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5zm6 0c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5z"/></svg>
         </a>
-        <button id="theme-toggle-btn" class="theme-toggle-btn" type="button" aria-label="Toggle theme">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        <button id="theme-toggle-btn" class="theme-toggle-btn" type="button" aria-label="Toggle editorial light or obsidian dark surface">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
         </button>
       </div>
     </div>
@@ -1383,109 +1136,112 @@
     <!-- Hero Main -->
     <div class="hero-main">
       <div class="hero-body">
-        <p class="hero-tagline"><span>⚡</span> multi-agent architecture · self-healing runtimes</p>
-        <h1 class="hero-headline">i build the systems<br/>behind <span class="emph">production ai.</span></h1>
-        <p class="hero-sub">The routing, state persistence, orchestration, evaluation, and guardrail layers that transform LLMs into <strong>reliable enterprise software</strong>.</p>
+        <p class="hero-tagline">ai builder · ai researcher · principal systems architect</p>
+        <h1 class="hero-headline">deterministic control<br/>behind <span class="emph">production ai.</span></h1>
+        <p class="hero-sub">Context signal firewalls, zero-trust MCP policy enclaves, 2D Pareto inference routers, recursive agent harnesses, and biologically grounded RL environments — <strong>verified by CI, strict typing, and published packages</strong>.</p>
+        <div class="hero-cta-row">
+          <a class="hero-cta-dark" href="#systems">Explore 10 Flagships →</a>
+          <a class="hero-cta-ghost" href="https://sandeep-hipparagi.github.io/" target="_blank" rel="noopener noreferrer">Read Technical Monographs ↗</a>
+        </div>
       </div>
 
-      <!-- Hero Interactive Tracer Card -->
-      <aside class="hero-sim-card" id="simulator" aria-label="Interactive State Graph Simulator">
+      <!-- Interactive Governed Pipeline Simulator -->
+      <aside class="hero-sim-card" id="simulator" aria-label="Interactive Governed Agent Pipeline Simulator">
         <div class="sim-header">
           <div class="sim-dots">
             <span class="sim-dot red"></span>
             <span class="sim-dot yellow"></span>
             <span class="sim-dot green"></span>
           </div>
-          <span class="sim-title">aware.ai / runtime-tracer</span>
+          <span class="sim-title">governed-stack / runtime-tracer</span>
           <button id="sim-audio-toggle" class="sim-audio-btn" type="button" aria-pressed="true">
-            <span>🔊</span> <span class="audio-label">sfx: on</span>
+            <span class="audio-label">sfx: on</span>
           </button>
         </div>
 
-        <div class="sim-screen">
-          <div class="sim-query-box">
-            <span class="sim-query-label">Ingested Intent</span>
-            <span class="sim-query-text">"Legal Statutory Audit (BNS-2023)"</span>
-          </div>
-
-          <div class="sim-graph">
-            <div class="sim-step" data-step-num="1" data-state="idle">
-              <span class="step-indicator">1</span>
-              <div class="step-details">
-                <div class="step-name"><span>Gateway Ingestion</span> <span class="step-metric">FastAPI (1.8ms)</span></div>
-                <div class="step-desc">Token auth validated &amp; request decrypted</div>
-              </div>
-            </div>
-
-            <div class="sim-step" data-step-num="2" data-state="idle">
-              <span class="step-indicator">2</span>
-              <div class="step-details">
-                <div class="step-name"><span>Guardrail Filtering</span> <span class="step-metric">OWASP Pass</span></div>
-                <div class="step-desc">PII scrubbed &amp; prompt injection checks clean</div>
-              </div>
-            </div>
-
-            <div class="sim-step" data-step-num="3" data-state="idle">
-              <span class="step-indicator">3</span>
-              <div class="step-details">
-                <div class="step-name"><span>Model Routing</span> <span class="step-metric">Llama3-8b-Wisdom</span></div>
-                <div class="step-desc">3-Stage context pipe (Instruction → Thought → Resp)</div>
-              </div>
-            </div>
-
-            <div class="sim-step" data-step-num="4" data-state="idle">
-              <span class="step-indicator">4</span>
-              <div class="step-details">
-                <div class="step-name"><span>Agent Tool Execution</span> <span class="step-metric">Redis State</span></div>
-                <div class="step-desc">Deterministic state graph invocation &amp; memory sync</div>
-              </div>
-            </div>
-
-            <div class="sim-step" data-step-num="5" data-state="idle">
-              <span class="step-indicator">5</span>
-              <div class="step-details">
-                <div class="step-name"><span>Self-Healing Loop</span> <span class="step-metric">Healer Agent</span></div>
-                <div class="step-desc">Automated schema repair &amp; retry idempotency</div>
-              </div>
-            </div>
-
-            <div class="sim-step" data-step-num="6" data-state="idle">
-              <span class="step-indicator">6</span>
-              <div class="step-details">
-                <div class="step-name"><span>Production Delivery</span> <span class="step-metric">200 OK</span></div>
-                <div class="step-desc">Structured JSON payload verified &amp; emitted</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="sim-controls">
-            <button id="sim-run-btn" class="sim-trigger-btn" type="button">▶ Run Normal Trace</button>
-            <button id="sim-fail-btn" class="sim-trigger-btn" style="background: #e28743;" type="button">⚡ Test Fail &amp; Self-Heal</button>
-            <button id="sim-reset-btn" class="sim-reset-btn" type="button">↺ Reset</button>
-          </div>
-          <div style="font-size: 10px; color: var(--dark-ink-dim); text-align: center; margin-top: 4px;">Status: <span id="sim-status-text" style="color: var(--dark-accent);">ready</span></div>
+        <div class="sim-query-box">
+          <span class="sim-query-label">Active Workload</span>
+          <span class="sim-query-text">"Multi-step MCP Claim + Reasoning Route"</span>
         </div>
+
+        <div class="sim-graph">
+          <div class="sim-step" data-step-num="1" data-state="idle">
+            <span class="step-indicator">1</span>
+            <div class="step-details">
+              <div class="step-name"><span>agent-snr</span> <span class="step-metric">108/108 tests</span></div>
+              <div class="step-desc">SNR context pruning &amp; loop-entropy circuit breaker</div>
+            </div>
+          </div>
+
+          <div class="sim-step" data-step-num="2" data-state="idle">
+            <span class="step-indicator">2</span>
+            <div class="step-details">
+              <div class="step-name"><span>context-guard</span> <span class="step-metric">41/41 tests</span></div>
+              <div class="step-desc">State-ledger compression preserving verified IDs</div>
+            </div>
+          </div>
+
+          <div class="sim-step" data-step-num="3" data-state="idle">
+            <span class="step-indicator">3</span>
+            <div class="step-details">
+              <div class="step-name"><span>Inference-Pareto-Router</span> <span class="step-metric">p99 0.181 ms</span></div>
+              <div class="step-desc">2D (model-tier x reasoning-effort) offline coordinate select</div>
+            </div>
+          </div>
+
+          <div class="sim-step" data-step-num="4" data-state="idle">
+            <span class="step-indicator">4</span>
+            <div class="step-details">
+              <div class="step-name"><span>aegis-core + sentinel-mcp</span> <span class="step-metric">fail-closed</span></div>
+              <div class="step-desc">Schema gate, DPDP PII sanitization &amp; Merkle WORM append</div>
+            </div>
+          </div>
+
+          <div class="sim-step" data-step-num="5" data-state="idle">
+            <span class="step-indicator">5</span>
+            <div class="step-details">
+              <div class="step-name"><span>epistemic-guard + NexusGraph</span> <span class="step-metric">Tier 1–5</span></div>
+              <div class="step-desc">Source accountability &amp; tenant-isolated FalkorDB trace</div>
+            </div>
+          </div>
+
+          <div class="sim-step" data-step-num="6" data-state="idle">
+            <span class="step-indicator">6</span>
+            <div class="step-details">
+              <div class="step-name"><span>agent-benchmark-suite</span> <span class="step-metric">drift &lt;= 3%</span></div>
+              <div class="step-desc">SHA-256 workload digest verified in CI</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sim-controls">
+          <button id="sim-run-btn" class="sim-trigger-btn" type="button">▶ Run Governed Trace</button>
+          <button id="sim-fail-btn" class="sim-trigger-btn alt" type="button">⚡ Test Unconfirmed Block</button>
+          <button id="sim-reset-btn" class="sim-reset-btn" type="button">↺ Reset</button>
+        </div>
+        <div style="font-size: 11px; font-family: 'Geist Mono', monospace; color: var(--sim-ink-dim); text-align: center;">Status: <span id="sim-status-text" style="color: var(--signal-orange);">ready</span></div>
       </aside>
     </div>
 
     <!-- Hero Footer -->
     <div class="hero-foot">
       <div class="install-stack">
-        <span class="install-label">open-source model · run via Ollama</span>
-        <pre class="install" aria-label="Run Wisdom Model command"><span class="copy-wrap"><button class="copy" type="button" data-copy="ollama run Sandeep4235/llama3-8b-Wisdom-gguf">copy</button></span><code><span class="prompt">$</span> ollama run Sandeep4235/llama3-8b-Wisdom-gguf</code></pre>
-        <span class="install-label">public graph engine · clone</span>
-        <pre class="install" aria-label="Clone NexusGraph command"><span class="copy-wrap"><button class="copy" type="button" data-copy="git clone https://github.com/Sandeep-Hipparagi/NexusGraph">copy</button></span><code><span class="prompt">$</span> git clone https://github.com/Sandeep-Hipparagi/NexusGraph</code></pre>
-        <span class="install-label">sovereign indic voice agent · clone</span>
-        <pre class="install" aria-label="Clone SLNG-AI command"><span class="copy-wrap"><button class="copy" type="button" data-copy="git clone https://github.com/Sandeep-Hipparagi/SLNG-AI">copy</button></span><code><span class="prompt">$</span> git clone https://github.com/Sandeep-Hipparagi/SLNG-AI</code></pre>
+        <span class="install-label">PyPI flagship stack · install</span>
+        <pre class="install" aria-label="Install PyPI flagship stack"><span class="copy-wrap"><button class="copy" type="button" data-copy="pip install agent-snr context-guards pareto-router aegiscore-ai provenance-guard sentinel-mcp-guard">copy</button></span><code><span class="prompt">$</span> pip install agent-snr context-guards pareto-router aegiscore-ai provenance-guard sentinel-mcp-guard</code></pre>
+        <span class="install-label">npm zero-trust enclave · install</span>
+        <pre class="install" aria-label="Install npm AegisCore packages"><span class="copy-wrap"><button class="copy" type="button" data-copy="npm install @aegiscore-ai/core @aegiscore-ai/sdk">copy</button></span><code><span class="prompt">$</span> npm install @aegiscore-ai/core @aegiscore-ai/sdk</code></pre>
+        <span class="install-label">GHCR container runtime · pull</span>
+        <pre class="install" aria-label="Pull AegisCore GHCR image"><span class="copy-wrap"><button class="copy" type="button" data-copy="docker pull ghcr.io/sandeep-hipparagi/aegis-core:latest">copy</button></span><code><span class="prompt">$</span> docker pull ghcr.io/sandeep-hipparagi/aegis-core:latest</code></pre>
       </div>
 
       <aside class="hlb-card">
-        <h2 class="hlb-title">The Engineering <em>Philosophy</em></h2>
-        <p class="hlb-copy">The real advantage in enterprise AI is not just the model weights. It is the architecture around them: routing, verification, and deterministic error loops.</p>
+        <h2 class="hlb-title">The Engineering <em>Thesis</em></h2>
+        <p class="hlb-copy">Every public flagship in this portfolio enforces deterministic invariants around probabilistic models — and backs those claims with automated test suites, strict static checks, and reproducible CI leaderboards.</p>
         <ul class="hlb-facts">
-          <li>Zero-downtime routing</li>
-          <li>Self-healing state graphs</li>
-          <li>Governed HitL checkpoints</li>
+          <li>10 Bucket-1 Flagships</li>
+          <li>7 Verified PyPI Distributions</li>
+          <li>8 Public GHCR Containers</li>
+          <li>3,509 CellGemma GGUF Pulls</li>
         </ul>
       </aside>
     </div>
@@ -1497,17 +1253,17 @@
   <section class="video-section" id="launch-video" aria-labelledby="video-title">
     <div class="video-inner">
       <div class="section-head">
-        <p class="section-eyebrow">prototype → production · the story</p>
+        <p class="section-eyebrow">master portfolio reel · media-v2</p>
         <h2 class="section-title" id="video-title">the <em>launch video.</em></h2>
-        <p class="section-desc">A condensed overview of architecture-first AI engineering: from brittle probabilistic reasoning to deterministic, self-healing state graphs.</p>
+        <p class="section-desc">A condensed architectural tour from brittle probabilistic prompting to deterministic, CI-verified multi-agent control planes.</p>
       </div>
       <div class="video-card" aria-label="Launch video card">
         <div class="video-frame">
-          <video id="launch-vid" autoplay muted loop playsinline poster="assets/video/poster.jpg" aria-label="Sandeep Hipparagi profile launch video">
+          <video id="launch-vid" autoplay muted loop playsinline poster="assets/video/poster.jpg" aria-label="Sandeep Hipparagi master portfolio launch reel">
             <source src="assets/video/brag.mp4" type="video/mp4" />
           </video>
           <div class="video-coming-soon" id="video-placeholder-overlay" aria-hidden="true">
-            <span class="coming-soon-label">⬡ launch video · rendering</span>
+            <span class="coming-soon-label">master portfolio reel (media-v2)</span>
             <span class="coming-soon-sub">built with /brag &amp; hyperframes</span>
           </div>
         </div>
@@ -1516,7 +1272,10 @@
             <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z"/></svg>
             <span class="vid-sound-label">tap for sound</span>
           </button>
-          <span class="video-caption">15–25s architecture story arc</span>
+          <div class="video-caption">
+            <span>1080p walkthrough · deterministic control planes</span>
+            <a href="https://github.com/Sandeep-Hipparagi/Sandeep-Hipparagi/releases/tag/media-v2" target="_blank" rel="noopener noreferrer">Watch / Download media-v2 ↗</a>
+          </div>
         </div>
       </div>
     </div>
@@ -1527,87 +1286,501 @@
        ============================================================ -->
   <main id="main">
 
-    <!-- PROTOTYPE -> PRODUCTION VISUAL SECTION -->
-    <section class="section p2p-section" id="proto-to-prod" aria-labelledby="p2p-title">
+    <!-- PROTOTYPE -> PRODUCTION -->
+    <section class="section section-divider" id="proto-to-prod" aria-labelledby="p2p-title">
       <div class="section-head">
         <p class="section-eyebrow">the engineering transformation</p>
         <h2 class="section-title" id="p2p-title">prototype <em>→ production.</em></h2>
-        <p class="section-desc">How BluePatterns AI transitions experimental model research into dependable, enterprise-hardened software systems.</p>
+        <p class="section-desc">Moving experimental LLM workflows into deterministic, fail-closed, benchmarked software infrastructure.</p>
       </div>
 
       <dl class="p2p-grid" role="list">
         <div class="p2p-row" role="listitem">
           <dt class="p2p-from">Experimental Prompts</dt>
           <div class="p2p-arrow" aria-hidden="true">→</div>
-          <dd class="p2p-to">Deterministic Multi-Agent State Routing</dd>
+          <dd class="p2p-to">Deterministic Multi-Agent State Routing &amp; Recursive Harnesses</dd>
         </div>
         <div class="p2p-row" role="listitem">
           <dt class="p2p-from">Brittle Reasoning Flows</dt>
           <div class="p2p-arrow" aria-hidden="true">→</div>
-          <dd class="p2p-to">Self-Healing Loops &amp; Fallback Runtimes</dd>
+          <dd class="p2p-to">SNR Circuit Breakers, Self-Healing Loops &amp; Fallback Runtimes</dd>
         </div>
         <div class="p2p-row" role="listitem">
           <dt class="p2p-from">Undefined Vulnerabilities</dt>
           <div class="p2p-arrow" aria-hidden="true">→</div>
-          <dd class="p2p-to">OWASP LLM Guardrails &amp; PII Gateways</dd>
+          <dd class="p2p-to">Zero-Trust MCP Guardrails &amp; Tier 1–5 Provenance Enclaves</dd>
         </div>
         <div class="p2p-row" role="listitem">
-          <dt class="p2p-from">Black-box Executions</dt>
+          <dt class="p2p-from">Black-Box Executions</dt>
           <div class="p2p-arrow" aria-hidden="true">→</div>
-          <dd class="p2p-to">Auditable Human-in-the-Loop (HITL) Checkpoints</dd>
+          <dd class="p2p-to">Merkle WORM-Auditable, HITL-Checkpointed Decisions</dd>
         </div>
         <div class="p2p-row" role="listitem">
-          <dt class="p2p-from">Single Demos</dt>
+          <dt class="p2p-from">Unverified Benchmarks</dt>
           <div class="p2p-arrow" aria-hidden="true">→</div>
-          <dd class="p2p-to">Scalable, Containerized Microservices</dd>
+          <dd class="p2p-to">CI-Enforced, SHA-256-Digested Leaderboards (&lt;= 3% Drift)</dd>
         </div>
       </dl>
     </section>
 
-    <!-- SECTION 1: OPEN-SOURCE MODELS & GGUFS -->
-    <section class="section" id="models" aria-labelledby="models-title">
+    <!-- BUCKET 1: TOP FLAGSHIP SYSTEMS (10 REPOS) -->
+    <section class="section section-divider" id="systems" aria-labelledby="systems-title">
       <div class="section-head">
-        <p class="section-eyebrow">fine-tuned weights · low-latency quantization</p>
-        <h2 class="section-title" id="models-title">open-source <em>models.</em></h2>
-        <p class="section-desc">Custom weights fine-tuned with Unsloth QLoRA, engineered with structured reasoning pipelines and distributed as multi-format GGUFs for CPU/GPU inference.</p>
+        <p class="section-eyebrow">bucket 1 · 10 verified flagship repositories</p>
+        <h2 class="section-title" id="systems-title">flagship <em>systems.</em></h2>
+        <p class="section-desc">Curated from 44 live repositories: deterministic control planes, zero-trust MCP enclaves, inference routers, recursive search harnesses, and biologically grounded RL virtual labs.</p>
       </div>
 
-      <div class="spotlight-grid">
-        <!-- Model 1 -->
-        <article class="spotlight-card">
-          <div class="card-top">
-            <span class="card-cmd">llama3-8b-Wisdom</span>
-            <span class="card-badge">83 downloads</span>
+      <div class="filter-bar" role="group" aria-label="Filter flagship systems">
+        <button class="filter-btn" type="button" data-filter="all" data-active="true">all flagships (10)</button>
+        <button class="filter-btn" type="button" data-filter="control-plane" data-active="false">control plane &amp; security</button>
+        <button class="filter-btn" type="button" data-filter="agents-rl" data-active="false">agents, graph &amp; rl</button>
+        <button class="filter-btn" type="button" data-filter="evals-mcp" data-active="false">evals &amp; mcp</button>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- 01: agent-snr -->
+        <article class="gallery-card" data-category="control-plane">
+          <div class="gallery-card-top">
+            <span class="gallery-num">01 / SIGNAL FIREWALL</span>
+            <span class="status-badge">108/108 tests · CI green</span>
           </div>
-          <p class="card-summary">Fine-tuned Llama-3 8B using Unsloth QLoRA on a curated philosophical corpus. Features a strict 3-stage prompt architecture (<strong>Instruction → Thought → Response</strong>) to prevent conversational drift and hallucination.</p>
+          <h3 class="gallery-card-title">agent-snr</h3>
+          <p class="gallery-card-desc">L4/L5 Signal Firewall for AI agents: SNR-scored context pruning, loop-entropy and goal-drift circuit breakers, skip-level DAG routing, and 163 zero-crash fuzz probes.</p>
           <div class="tech-pills">
-            <span class="tech-pill">Unsloth QLoRA</span>
-            <span class="tech-pill">GGUF (Q4_K_M, Q5_K_M, Q8_0)</span>
-            <span class="tech-pill">llama.cpp</span>
-            <span class="tech-pill">Model Card Governance</span>
+            <span class="tech-pill">PyPI: agent-snr</span>
+            <span class="tech-pill">mypy strict</span>
+            <span class="tech-pill">GHCR</span>
+            <span class="tech-pill">media-v2</span>
           </div>
-          <div class="install-stack card-install">
-            <span class="install-label">hugging face release</span>
-            <pre class="install"><span class="copy-wrap"><button class="copy" type="button" data-copy="git clone https://huggingface.co/Sandeep4235/llama3-8b-Wisdom-gguf">copy</button></span><code><span class="prompt">$</span> git clone https://huggingface.co/Sandeep4235/llama3-8b-Wisdom-gguf</code></pre>
-          </div>
-          <div class="card-link-bar">
-            <span>License: Llama-3</span>
-            <a href="https://huggingface.co/Sandeep4235/llama3-8b-Wisdom-gguf" target="_blank" rel="noopener">View Model Card →</a>
+          <div class="gallery-card-foot">
+            <button class="inspect-btn" type="button" data-inspect="agent-snr">Inspect Specs</button>
+            <div class="gallery-links">
+              <a href="https://sandeep-hipparagi.github.io/agent-snr/" target="_blank" rel="noopener noreferrer">Monograph</a>
+              <a href="https://pypi.org/project/agent-snr/" target="_blank" rel="noopener noreferrer">PyPI</a>
+              <a href="https://github.com/Sandeep-Hipparagi/agent-snr" target="_blank" rel="noopener noreferrer">GitHub →</a>
+            </div>
           </div>
         </article>
 
-        <!-- Model 2 -->
+        <!-- 02: aegis-core -->
+        <article class="gallery-card" data-category="control-plane evals-mcp">
+          <div class="gallery-card-top">
+            <span class="gallery-num">02 / ZERO-TRUST ENCLAVE</span>
+            <span class="status-badge">73 TS + 15 Py tests · CI green</span>
+          </div>
+          <h3 class="gallery-card-title">aegis-core</h3>
+          <p class="gallery-card-desc">Zero-trust policy enclave for AI agents: fail-closed schema validation, SHA-256 WORM audit ledger, HITL gates, DPDP/HIPAA PII sanitizer, and TypeScript + Python SDKs.</p>
+          <div class="tech-pills">
+            <span class="tech-pill">npm: @aegiscore-ai/core</span>
+            <span class="tech-pill">PyPI: aegiscore-ai</span>
+            <span class="tech-pill">SEC-01…09</span>
+            <span class="tech-pill">GHCR</span>
+          </div>
+          <div class="gallery-card-foot">
+            <button class="inspect-btn" type="button" data-inspect="aegis-core">Inspect Specs</button>
+            <div class="gallery-links">
+              <a href="https://sandeep-hipparagi.github.io/aegis-core/" target="_blank" rel="noopener noreferrer">Monograph</a>
+              <a href="https://www.npmjs.com/package/@aegiscore-ai/core" target="_blank" rel="noopener noreferrer">npm</a>
+              <a href="https://github.com/Sandeep-Hipparagi/aegis-core" target="_blank" rel="noopener noreferrer">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 03: Inference-Pareto-Router -->
+        <article class="gallery-card" data-category="control-plane">
+          <div class="gallery-card-top">
+            <span class="gallery-num">03 / PARETO ROUTER</span>
+            <span class="status-badge">p99 0.181 ms · 48/48 tests</span>
+          </div>
+          <h3 class="gallery-card-title">Inference-Pareto-Router</h3>
+          <p class="gallery-card-desc">Sub-millisecond 2D (model-tier x reasoning-effort) Pareto routing engine with zero network calls in the decision path, mypy --strict, and 214 fuzz probes.</p>
+          <div class="tech-pills">
+            <span class="tech-pill">PyPI: pareto-router</span>
+            <span class="tech-pill">mypy --strict</span>
+            <span class="tech-pill">GHCR</span>
+            <span class="tech-pill">media-v2</span>
+          </div>
+          <div class="gallery-card-foot">
+            <button class="inspect-btn" type="button" data-inspect="pareto-router">Inspect Specs</button>
+            <div class="gallery-links">
+              <a href="https://sandeep-hipparagi.github.io/Inference-Pareto-Router/" target="_blank" rel="noopener noreferrer">Monograph</a>
+              <a href="https://pypi.org/project/pareto-router/" target="_blank" rel="noopener noreferrer">PyPI</a>
+              <a href="https://github.com/Sandeep-Hipparagi/Inference-Pareto-Router" target="_blank" rel="noopener noreferrer">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 04: sentinel-mcp -->
+        <article class="gallery-card" data-category="evals-mcp control-plane">
+          <div class="gallery-card-top">
+            <span class="gallery-num">04 / REGISTRY MCP SERVER</span>
+            <span class="status-badge">76/76 tests · 12/12 conformance</span>
+          </div>
+          <h3 class="gallery-card-title">sentinel-mcp</h3>
+          <p class="gallery-card-desc">Official MCP Registry server: deterministic Tier 1–5 claim verification, fail-closed policy gate, Merkle-chained WORM audit ledger, and FalkorDB-to-SQLite memory fallback.</p>
+          <div class="tech-pills">
+            <span class="tech-pill">PyPI: sentinel-mcp-guard</span>
+            <span class="tech-pill">p95 0.014 ms</span>
+            <span class="tech-pill">MCP 1.x/2.x</span>
+            <span class="tech-pill">GHCR</span>
+          </div>
+          <div class="gallery-card-foot">
+            <button class="inspect-btn" type="button" data-inspect="sentinel-mcp">Inspect Specs</button>
+            <div class="gallery-links">
+              <a href="https://sandeep-hipparagi.github.io/sentinel-mcp/" target="_blank" rel="noopener noreferrer">Monograph</a>
+              <a href="https://pypi.org/project/sentinel-mcp-guard/" target="_blank" rel="noopener noreferrer">PyPI</a>
+              <a href="https://github.com/Sandeep-Hipparagi/sentinel-mcp" target="_blank" rel="noopener noreferrer">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 05: agent-benchmark-suite -->
+        <article class="gallery-card" data-category="evals-mcp">
+          <div class="gallery-card-top">
+            <span class="gallery-num">05 / UNIFIED EVALUATOR</span>
+            <span class="status-badge">85/85 tests · drift &lt;= 3%</span>
+          </div>
+          <h3 class="gallery-card-title">agent-benchmark-suite</h3>
+          <p class="gallery-card-desc">Unified reproducible benchmark harness executing native flagship adapters against SHA-256-digested workloads with byte-stable leaderboards and CI drift gating.</p>
+          <div class="tech-pills">
+            <span class="tech-pill">PyPI: agent-benchmark-suite</span>
+            <span class="tech-pill">SHA-256 Digests</span>
+            <span class="tech-pill">mypy strict</span>
+            <span class="tech-pill">GHCR</span>
+          </div>
+          <div class="gallery-card-foot">
+            <button class="inspect-btn" type="button" data-inspect="benchmark-suite">Inspect Specs</button>
+            <div class="gallery-links">
+              <a href="https://sandeep-hipparagi.github.io/agent-benchmark-suite/" target="_blank" rel="noopener noreferrer">Monograph</a>
+              <a href="https://pypi.org/project/agent-benchmark-suite/" target="_blank" rel="noopener noreferrer">PyPI</a>
+              <a href="https://github.com/Sandeep-Hipparagi/agent-benchmark-suite" target="_blank" rel="noopener noreferrer">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 06: epistemic-guard -->
+        <article class="gallery-card" data-category="control-plane evals-mcp">
+          <div class="gallery-card-top">
+            <span class="gallery-num">06 / PROVENANCE ENGINE</span>
+            <span class="status-badge">89/89 tests · CI green</span>
+          </div>
+          <h3 class="gallery-card-title">epistemic-guard</h3>
+          <p class="gallery-card-desc">Deterministic provenance auditing &amp; two-sided listening engine enforcing Tier 1–5 source accountability and zero-hallucination DO_NOT_SHARE_UNCONFIRMED invariants.</p>
+          <div class="tech-pills">
+            <span class="tech-pill">PyPI: provenance-guard</span>
+            <span class="tech-pill">MCP 1.x/2.x</span>
+            <span class="tech-pill">GHCR</span>
+            <span class="tech-pill">media-v2</span>
+          </div>
+          <div class="gallery-card-foot">
+            <button class="inspect-btn" type="button" data-inspect="epistemic-guard">Inspect Specs</button>
+            <div class="gallery-links">
+              <a href="https://sandeep-hipparagi.github.io/epistemic-guard/" target="_blank" rel="noopener noreferrer">Monograph</a>
+              <a href="https://pypi.org/project/provenance-guard/" target="_blank" rel="noopener noreferrer">PyPI</a>
+              <a href="https://github.com/Sandeep-Hipparagi/epistemic-guard" target="_blank" rel="noopener noreferrer">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 07: cellgym (NEWLY PROMOTED) -->
+        <article class="gallery-card" data-category="agents-rl">
+          <div class="gallery-card-top">
+            <span class="gallery-num">07 / BIO-RL VIRTUAL LAB</span>
+            <span class="status-badge">CI green · 3,509 HF GGUF pulls</span>
+          </div>
+          <h3 class="gallery-card-title">cellgym</h3>
+          <p class="gallery-card-desc">Biologically grounded Gymnasium POMDP RL virtual laboratory powered by google/cellgemma-e4b with 5 anti-reward-hacking guardrail layers, PPO belief policy, and live Vercel + HF ZeroGPU Space.</p>
+          <div class="tech-pills">
+            <span class="tech-pill">Gymnasium POMDP</span>
+            <span class="tech-pill">CellGemma E4B</span>
+            <span class="tech-pill">8 pytest suites</span>
+            <span class="tech-pill">Vercel + HF</span>
+          </div>
+          <div class="gallery-card-foot">
+            <button class="inspect-btn" type="button" data-inspect="cellgym">Inspect Specs</button>
+            <div class="gallery-links">
+              <a href="https://cellgym-gamma.vercel.app" target="_blank" rel="noopener noreferrer">Live Lab</a>
+              <a href="https://huggingface.co/Sandeep4235/cellgemma-e4b-GGUF" target="_blank" rel="noopener noreferrer">GGUF</a>
+              <a href="https://github.com/Sandeep-Hipparagi/cellgym" target="_blank" rel="noopener noreferrer">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 08: context-guard -->
+        <article class="gallery-card" data-category="control-plane">
+          <div class="gallery-card-top">
+            <span class="gallery-num">08 / CONTEXT PROXY</span>
+            <span class="status-badge">41/41 tests · CI green</span>
+          </div>
+          <h3 class="gallery-card-title">context-guard</h3>
+          <p class="gallery-card-desc">Dual-layer context health guardrail &amp; state-ledger compression engine: OpenAI-compatible FastAPI proxy, MCP server, and Python SDK preventing context poisoning.</p>
+          <div class="tech-pills">
+            <span class="tech-pill">PyPI: context-guards</span>
+            <span class="tech-pill">FastAPI Proxy</span>
+            <span class="tech-pill">GHCR</span>
+            <span class="tech-pill">media-v2</span>
+          </div>
+          <div class="gallery-card-foot">
+            <button class="inspect-btn" type="button" data-inspect="context-guard">Inspect Specs</button>
+            <div class="gallery-links">
+              <a href="https://sandeep-hipparagi.github.io/context-guard/" target="_blank" rel="noopener noreferrer">Monograph</a>
+              <a href="https://pypi.org/project/context-guards/" target="_blank" rel="noopener noreferrer">PyPI</a>
+              <a href="https://github.com/Sandeep-Hipparagi/context-guard" target="_blank" rel="noopener noreferrer">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 09: NexusGraph -->
+        <article class="gallery-card" data-category="agents-rl evals-mcp">
+          <div class="gallery-card-top">
+            <span class="gallery-num">09 / GRAPH MEMORY</span>
+            <span class="status-badge">38/38 tests · CI green</span>
+          </div>
+          <h3 class="gallery-card-title">NexusGraph</h3>
+          <p class="gallery-card-desc">Multi-agent incident intelligence on FalkorDB sparse-matrix GraphBLAS traversal: tenant isolation, Cypher execution traces, episodic graph memory, and FastMCP tooling.</p>
+          <div class="tech-pills">
+            <span class="tech-pill">FalkorDB</span>
+            <span class="tech-pill">FastMCP</span>
+            <span class="tech-pill">GHCR</span>
+            <span class="tech-pill">media-v2</span>
+          </div>
+          <div class="gallery-card-foot">
+            <button class="inspect-btn" type="button" data-inspect="nexusgraph">Inspect Specs</button>
+            <div class="gallery-links">
+              <a href="https://sandeep-hipparagi.github.io/NexusGraph/" target="_blank" rel="noopener noreferrer">Monograph</a>
+              <a href="https://github.com/users/Sandeep-Hipparagi/packages/container/package/nexusgraph" target="_blank" rel="noopener noreferrer">GHCR</a>
+              <a href="https://github.com/Sandeep-Hipparagi/NexusGraph" target="_blank" rel="noopener noreferrer">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 10: perplexica (NEWLY PROMOTED) -->
+        <article class="gallery-card" data-category="agents-rl">
+          <div class="gallery-card-top">
+            <span class="gallery-num">10 / RECURSIVE SEARCH AGENT</span>
+            <span class="status-badge">CI &amp; Vercel CD green</span>
+          </div>
+          <h3 class="gallery-card-title">perplexica</h3>
+          <p class="gallery-card-desc">Unified AI search &amp; recursive agent engine merging Vane (Next.js 16, SearXNG, RAG, Playwright) with Google Research Harness2 (Propose–Probe–Compose over c1..c8 trees &amp; EXPERIENCE.md).</p>
+          <div class="tech-pills">
+            <span class="tech-pill">Next.js 16 + FastAPI</span>
+            <span class="tech-pill">Harness2 c1..c8</span>
+            <span class="tech-pill">JSON Schema Contracts</span>
+            <span class="tech-pill">SearXNG</span>
+          </div>
+          <div class="gallery-card-foot">
+            <button class="inspect-btn" type="button" data-inspect="perplexica">Inspect Specs</button>
+            <div class="gallery-links">
+              <a href="https://github.com/Sandeep-Hipparagi/perplexica/blob/master/ARCHITECTURE_MERGE_PLAN.md" target="_blank" rel="noopener noreferrer">Arch Plan</a>
+              <a href="https://github.com/Sandeep-Hipparagi/perplexica" target="_blank" rel="noopener noreferrer">GitHub →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- BUCKET 2: SELECTED SECONDARY ENGINEERING (14 REPOS) -->
+    <section class="section section-divider" id="secondary" aria-labelledby="secondary-title">
+      <div class="section-head">
+        <p class="section-eyebrow">bucket 2 · 14 categorized engineering repositories</p>
+        <h2 class="section-title" id="secondary-title">selected <em>engineering.</em></h2>
+        <p class="section-desc">Additional autonomous agent swarms, Indic voice platforms, creative WebGL2 tooling, and domain software outside the core Bucket 1 stack.</p>
+      </div>
+
+      <div class="secondary-table-wrap">
+        <table class="sec-table">
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Repository</th>
+              <th>Engineering Summary</th>
+              <th>Links</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="cat-tag">Agents</span></td>
+              <td><strong>Context-Intuition</strong></td>
+              <td>Local-first personal agent swarm (VibeCore): Temporal KG, edit-delta induction, Tier-2 HITL enclave, Chrome MV3 bridge (12 test modules, CI green).</td>
+              <td><a href="https://github.com/Sandeep-Hipparagi/Context-Intuition" target="_blank" rel="noopener noreferrer">GitHub ↗</a></td>
+            </tr>
+            <tr>
+              <td><span class="cat-tag">Agents</span></td>
+              <td><strong>arc-agi-3-rsi</strong></td>
+              <td>Two-loop Recursive Self-Improvement harness for ARC-AGI-3 with pure-NumPy RLM REPL &amp; non-regression evolutionary gate (16 tests).</td>
+              <td><a href="https://github.com/Sandeep-Hipparagi/arc-agi-3-rsi" target="_blank" rel="noopener noreferrer">GitHub ↗</a></td>
+            </tr>
+            <tr>
+              <td><span class="cat-tag">Agents</span></td>
+              <td><strong>gemini-minecraft-agent-harness</strong></td>
+              <td>Gemini 2.5 Flash/Pro multi-agent Mineflayer + pi-coding-agent harness with telemetry &amp; A/B benchmarking.</td>
+              <td><a href="https://github.com/Sandeep-Hipparagi/gemini-minecraft-agent-harness" target="_blank" rel="noopener noreferrer">GitHub ↗</a></td>
+            </tr>
+            <tr>
+              <td><span class="cat-tag">Agents</span></td>
+              <td><strong>aware-ai</strong></td>
+              <td>Local-first dual-plane FastAPI + Ollama + Redis inference gateway with MCP integration and E2E verification.</td>
+              <td><a href="https://github.com/Sandeep-Hipparagi/aware-ai" target="_blank" rel="noopener noreferrer">GitHub ↗</a></td>
+            </tr>
+            <tr>
+              <td><span class="cat-tag">Voice AI</span></td>
+              <td><strong>SLNG-AI</strong></td>
+              <td>Sovereign Indic triage voice agent (unmute + SLNG ap-south gateway + Gemini 2.5 Flash) with fast-path context router (CI green).</td>
+              <td><a href="https://github.com/Sandeep-Hipparagi/SLNG-AI" target="_blank" rel="noopener noreferrer">GitHub ↗</a></td>
+            </tr>
+            <tr>
+              <td><span class="cat-tag">Voice AI</span></td>
+              <td><strong>Failproof-Agent</strong></td>
+              <td>Fail-closed Sarvam + Gemini + Graphiti voice concierge with playback-verified booking enclave &amp; SHA-256 WORM JSONL ledger.</td>
+              <td><a href="https://github.com/Sandeep-Hipparagi/Failproof-Agent" target="_blank" rel="noopener noreferrer">GitHub ↗</a></td>
+            </tr>
+            <tr>
+              <td><span class="cat-tag">Voice AI</span></td>
+              <td><strong>cybersaarthi</strong></td>
+              <td>Voice-first cyber-fraud triage on Cloudflare Workers + D1 with Drizzle ORM &amp; contract-verified API.</td>
+              <td><a href="https://sandeep-hipparagi.github.io/cybersaarthi/" target="_blank" rel="noopener noreferrer">Pages</a> · <a href="https://github.com/Sandeep-Hipparagi/cybersaarthi" target="_blank" rel="noopener noreferrer">GitHub ↗</a></td>
+            </tr>
+            <tr>
+              <td><span class="cat-tag">Voice AI</span></td>
+              <td><strong>Griffin-R</strong></td>
+              <td>Real-time technical interviewer combining Tavus CVI Digital Human and LiveKit SFU with Pydantic state validation.</td>
+              <td><a href="https://github.com/Sandeep-Hipparagi/Griffin-R" target="_blank" rel="noopener noreferrer">GitHub ↗</a></td>
+            </tr>
+            <tr>
+              <td><span class="cat-tag">Monographs</span></td>
+              <td><strong>Sandeep-Hipparagi.github.io</strong></td>
+              <td>Astro field-engineering portal publishing 6 long-form technical monographs &amp; post-mortems (CI green).</td>
+              <td><a href="https://sandeep-hipparagi.github.io/" target="_blank" rel="noopener noreferrer">Live Hub</a> · <a href="https://github.com/Sandeep-Hipparagi/Sandeep-Hipparagi.github.io" target="_blank" rel="noopener noreferrer">GitHub ↗</a></td>
+            </tr>
+            <tr>
+              <td><span class="cat-tag">WebGL2</span></td>
+              <td><strong>ascii-studio</strong></td>
+              <td>100% client-side WebGL2 &amp; Web Worker ASCII Studio (2048x2048 instanced glyph atlas, 100k+ cells, SSIM QA, CI green).</td>
+              <td><a href="https://ascii-studio-brown.vercel.app" target="_blank" rel="noopener noreferrer">Live App</a> · <a href="https://github.com/Sandeep-Hipparagi/ascii-studio" target="_blank" rel="noopener noreferrer">GitHub ↗</a></td>
+            </tr>
+            <tr>
+              <td><span class="cat-tag">UI Motion</span></td>
+              <td><strong>Skipper-UI</strong></td>
+              <td>107 clean-room motion primitives (Next.js 15 + React 19 + Three.js/GSAP, 100% local digest-verified assets, CI green).</td>
+              <td><a href="https://sandeep-hipparagi.github.io/Skipper-UI/" target="_blank" rel="noopener noreferrer">Pages</a> · <a href="https://github.com/Sandeep-Hipparagi/Skipper-UI" target="_blank" rel="noopener noreferrer">GitHub ↗</a></td>
+            </tr>
+            <tr>
+              <td><span class="cat-tag">Systems</span></td>
+              <td><strong>Autonomous-Chrome-Dino-Bot</strong></td>
+              <td>Sub-ms Win32 GDI + OpenCV autonomous runner (&gt;2,000 FPS) with asymptotic velocity physics &amp; PyInstaller release (CI green).</td>
+              <td><a href="https://sandeep-hipparagi.github.io/Autonomous-Chrome-Dino-Bot/" target="_blank" rel="noopener noreferrer">Pages</a> · <a href="https://github.com/Sandeep-Hipparagi/Autonomous-Chrome-Dino-Bot" target="_blank" rel="noopener noreferrer">GitHub ↗</a></td>
+            </tr>
+            <tr>
+              <td><span class="cat-tag">Domain</span></td>
+              <td><strong>ca_practice_tools</strong></td>
+              <td>TallyPrime-grade retail POS, zero-mouse voucher entry &amp; Indian GST compliance suite for ERPNext v15 (CI green).</td>
+              <td><a href="https://github.com/Sandeep-Hipparagi/ca_practice_tools" target="_blank" rel="noopener noreferrer">GitHub ↗</a></td>
+            </tr>
+            <tr>
+              <td><span class="cat-tag">Models</span></td>
+              <td><strong>Qwen3-4B-PromptCraft</strong></td>
+              <td>Zero-reasoning system prompt generation Qwen3-4B LoRA + Python CLI &amp; test suite (146 HF GGUF downloads).</td>
+              <td><a href="https://huggingface.co/Sandeep4235/Qwen3-4B-PromptCraft-GGUF" target="_blank" rel="noopener noreferrer">HF</a> · <a href="https://github.com/Sandeep-Hipparagi/Qwen3-4B-PromptCraft" target="_blank" rel="noopener noreferrer">GitHub ↗</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PUBLISHED PACKAGES -->
+    <section class="section section-divider" id="packages" aria-labelledby="packages-title">
+      <div class="section-head">
+        <p class="section-eyebrow">verified distributions · pypi · npm · ghcr</p>
+        <h2 class="section-title" id="packages-title">published <em>packages.</em></h2>
+        <p class="section-desc">Live packages across PyPI, npmjs, GitHub Packages, and OCI-labeled GitHub Container Registry images.</p>
+      </div>
+
+      <div class="pkg-grid">
+        <div class="pkg-card">
+          <h3>PyPI (7 Packages)</h3>
+          <pre class="install"><span class="copy-wrap"><button class="copy" type="button" data-copy="pip install agent-snr context-guards pareto-router aegiscore-ai provenance-guard agent-benchmark-suite sentinel-mcp-guard">copy</button></span><code><span class="prompt">$</span> pip install agent-snr context-guards pareto-router aegiscore-ai provenance-guard agent-benchmark-suite sentinel-mcp-guard</code></pre>
+          <ul class="pkg-list">
+            <li><a href="https://pypi.org/project/agent-snr/" target="_blank" rel="noopener noreferrer">agent-snr</a> (0.1.1)</li>
+            <li><a href="https://pypi.org/project/context-guards/" target="_blank" rel="noopener noreferrer">context-guards</a> (0.1.0)</li>
+            <li><a href="https://pypi.org/project/pareto-router/" target="_blank" rel="noopener noreferrer">pareto-router</a> (0.1.2)</li>
+            <li><a href="https://pypi.org/project/aegiscore-ai/" target="_blank" rel="noopener noreferrer">aegiscore-ai</a> (0.1.3)</li>
+            <li><a href="https://pypi.org/project/provenance-guard/" target="_blank" rel="noopener noreferrer">provenance-guard</a> (0.2.2)</li>
+            <li><a href="https://pypi.org/project/agent-benchmark-suite/" target="_blank" rel="noopener noreferrer">agent-benchmark-suite</a> (0.1.0)</li>
+            <li><a href="https://pypi.org/project/sentinel-mcp-guard/" target="_blank" rel="noopener noreferrer">sentinel-mcp-guard</a> (0.1.1)</li>
+          </ul>
+        </div>
+
+        <div class="pkg-card">
+          <h3>npm &amp; GitHub Packages</h3>
+          <pre class="install"><span class="copy-wrap"><button class="copy" type="button" data-copy="npm install @aegiscore-ai/core@0.1.3 @aegiscore-ai/sdk@0.1.3">copy</button></span><code><span class="prompt">$</span> npm install @aegiscore-ai/core@0.1.3 @aegiscore-ai/sdk@0.1.3</code></pre>
+          <ul class="pkg-list">
+            <li><a href="https://www.npmjs.com/package/@aegiscore-ai/core" target="_blank" rel="noopener noreferrer">@aegiscore-ai/core</a> (0.1.3 · npmjs)</li>
+            <li><a href="https://www.npmjs.com/package/@aegiscore-ai/sdk" target="_blank" rel="noopener noreferrer">@aegiscore-ai/sdk</a> (0.1.3 · npmjs)</li>
+            <li><a href="https://github.com/users/Sandeep-Hipparagi/packages/npm/package/aegis-core" target="_blank" rel="noopener noreferrer">@sandeep-hipparagi/aegis-core</a> (0.1.3)</li>
+            <li><a href="https://github.com/users/Sandeep-Hipparagi/packages/npm/package/aegis-sdk" target="_blank" rel="noopener noreferrer">@sandeep-hipparagi/aegis-sdk</a> (0.1.3)</li>
+            <li><a href="https://github.com/users/Sandeep-Hipparagi/packages/npm/package/skipper-ui" target="_blank" rel="noopener noreferrer">@sandeep-hipparagi/skipper-ui</a> (1.0.1)</li>
+            <li><a href="https://github.com/users/Sandeep-Hipparagi/packages/npm/package/gemini-minecraft-agent-harness" target="_blank" rel="noopener noreferrer">@sandeep-hipparagi/gemini-minecraft-agent-harness</a> (0.1.0)</li>
+          </ul>
+        </div>
+
+        <div class="pkg-card">
+          <h3>Docker GHCR (8 Public Images)</h3>
+          <pre class="install"><span class="copy-wrap"><button class="copy" type="button" data-copy="docker pull ghcr.io/sandeep-hipparagi/sentinel-mcp:latest">copy</button></span><code><span class="prompt">$</span> docker pull ghcr.io/sandeep-hipparagi/sentinel-mcp:latest</code></pre>
+          <ul class="pkg-list">
+            <li><a href="https://github.com/users/Sandeep-Hipparagi/packages/container/package/aegis-core" target="_blank" rel="noopener noreferrer">ghcr.io/sandeep-hipparagi/aegis-core:latest</a></li>
+            <li><a href="https://github.com/users/Sandeep-Hipparagi/packages/container/package/agent-snr" target="_blank" rel="noopener noreferrer">ghcr.io/sandeep-hipparagi/agent-snr:latest</a></li>
+            <li><a href="https://github.com/users/Sandeep-Hipparagi/packages/container/package/sentinel-mcp" target="_blank" rel="noopener noreferrer">ghcr.io/sandeep-hipparagi/sentinel-mcp:latest</a></li>
+            <li><a href="https://github.com/users/Sandeep-Hipparagi/packages/container/package/pareto-router" target="_blank" rel="noopener noreferrer">ghcr.io/sandeep-hipparagi/pareto-router:latest</a></li>
+            <li><a href="https://github.com/users/Sandeep-Hipparagi/packages/container/package/provenance-guard" target="_blank" rel="noopener noreferrer">ghcr.io/sandeep-hipparagi/provenance-guard:latest</a></li>
+            <li><a href="https://github.com/users/Sandeep-Hipparagi/packages/container/package/context-guard" target="_blank" rel="noopener noreferrer">ghcr.io/sandeep-hipparagi/context-guard:latest</a></li>
+            <li><a href="https://github.com/users/Sandeep-Hipparagi/packages/container/package/agent-benchmark-suite" target="_blank" rel="noopener noreferrer">ghcr.io/sandeep-hipparagi/agent-benchmark-suite:latest</a></li>
+            <li><a href="https://github.com/users/Sandeep-Hipparagi/packages/container/package/nexusgraph" target="_blank" rel="noopener noreferrer">ghcr.io/sandeep-hipparagi/nexusgraph:latest</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- OPEN-SOURCE MODELS -->
+    <section class="section section-divider" id="models" aria-labelledby="models-title">
+      <div class="section-head">
+        <p class="section-eyebrow">hugging face · fine-tuned weights &amp; ggufs</p>
+        <h2 class="section-title" id="models-title">open-source <em>models.</em></h2>
+        <p class="section-desc">Biological foundation quantizations and Unsloth QLoRA fine-tunes distributed on Hugging Face for CPU and local GPU inference.</p>
+      </div>
+
+      <div class="spotlight-grid">
         <article class="spotlight-card">
           <div class="card-top">
-            <span class="card-cmd">Qwen3-4B-PromptCraft</span>
-            <span class="card-badge">41 downloads</span>
+            <span class="card-cmd">cellgemma-e4b-GGUF</span>
+            <span class="card-badge">3,509 downloads</span>
           </div>
-          <p class="card-summary">QLoRA fine-tune of Qwen3-4B specifically calibrated for zero-reasoning prompt metaprogramming, tool schema extraction, and structured JSON output under sub-50ms token generation latencies.</p>
+          <p class="card-summary">Quantized GGUF builds (Q8_0, Q6_K, BF16) of Google DeepMind's <code>google/cellgemma-e4b</code> preserving all 20,256 added gene-symbol tokens as <code>USER_DEFINED</code> with 253/253 tokenizer parity.</p>
           <div class="tech-pills">
-            <span class="tech-pill">Qwen3-4B Base</span>
-            <span class="tech-pill">GGUF Multi-Quant</span>
+            <span class="tech-pill">google/cellgemma-e4b</span>
+            <span class="tech-pill">llama.cpp</span>
+            <span class="tech-pill">20,256 Gene Tokens</span>
+          </div>
+          <div class="install-stack card-install">
+            <span class="install-label">run with llama-server</span>
+            <pre class="install"><span class="copy-wrap"><button class="copy" type="button" data-copy="llama-server -hf Sandeep4235/cellgemma-e4b-GGUF:Q8_0 -ngl 99 -c 8192">copy</button></span><code><span class="prompt">$</span> llama-server -hf Sandeep4235/cellgemma-e4b-GGUF:Q8_0 -ngl 99 -c 8192</code></pre>
+          </div>
+          <div class="card-link-bar">
+            <span>Single-Cell / Perturb-seq</span>
+            <a href="https://huggingface.co/Sandeep4235/cellgemma-e4b-GGUF" target="_blank" rel="noopener noreferrer">View Model Card →</a>
+          </div>
+        </article>
+
+        <article class="spotlight-card">
+          <div class="card-top">
+            <span class="card-cmd">Qwen3-4B-PromptCraft-GGUF</span>
+            <span class="card-badge">146 downloads</span>
+          </div>
+          <p class="card-summary">Unsloth QLoRA fine-tune of Qwen3-4B calibrated for zero-reasoning system prompt generation and constraint-heavy schema output without &lt;think&gt; tag leaks.</p>
+          <div class="tech-pills">
+            <span class="tech-pill">Qwen3-4B</span>
             <span class="tech-pill">Apache-2.0</span>
-            <span class="tech-pill">Tool Calling</span>
+            <span class="tech-pill">GGUF Multi-Quant</span>
           </div>
           <div class="install-stack card-install">
             <span class="install-label">hugging face release</span>
@@ -1615,282 +1788,59 @@
           </div>
           <div class="card-link-bar">
             <span>License: Apache-2.0</span>
-            <a href="https://huggingface.co/Sandeep4235/Qwen3-4B-PromptCraft-GGUF" target="_blank" rel="noopener">View Model Card →</a>
+            <a href="https://huggingface.co/Sandeep4235/Qwen3-4B-PromptCraft-GGUF" target="_blank" rel="noopener noreferrer">View Model Card →</a>
           </div>
         </article>
 
-        <!-- Model 3 -->
         <article class="spotlight-card">
           <div class="card-top">
-            <span class="card-cmd">llama3-2-lora-wisdom</span>
-            <span class="card-badge">23 downloads</span>
+            <span class="card-cmd">llama3-8b-Wisdom-gguf</span>
+            <span class="card-badge">111 downloads</span>
           </div>
-          <p class="card-summary">Llama-3.2-3B Instruct fine-tuned via Unsloth for compact, low-latency edge deployment on constrained devices. Specializes in philosophical reasoning, ethical dilemmas, and strategic clarity.</p>
+          <p class="card-summary">Fine-tuned Llama-3 8B using Unsloth QLoRA with a strict 3-stage Instruction → Thought → Response architecture for grounded reflective dialogue.</p>
           <div class="tech-pills">
-            <span class="tech-pill">Llama-3.2 3B</span>
-            <span class="tech-pill">Edge AI</span>
-            <span class="tech-pill">Unsloth LoRA</span>
+            <span class="tech-pill">Unsloth QLoRA</span>
+            <span class="tech-pill">GGUF (Q4_K_M / Q5_K_M / Q8_0)</span>
+            <span class="tech-pill">llama.cpp</span>
+          </div>
+          <div class="install-stack card-install">
+            <span class="install-label">run via Ollama</span>
+            <pre class="install"><span class="copy-wrap"><button class="copy" type="button" data-copy="ollama run hf.co/Sandeep4235/llama3-8b-Wisdom-gguf">copy</button></span><code><span class="prompt">$</span> ollama run hf.co/Sandeep4235/llama3-8b-Wisdom-gguf</code></pre>
+          </div>
+          <div class="card-link-bar">
+            <span>License: Llama-3</span>
+            <a href="https://huggingface.co/Sandeep4235/llama3-8b-Wisdom-gguf" target="_blank" rel="noopener noreferrer">View Model Card →</a>
+          </div>
+        </article>
+
+        <article class="spotlight-card">
+          <div class="card-top">
+            <span class="card-cmd">llama3-2-lora-wisdom &amp; qwen2.5-7b-adapter</span>
+            <span class="card-badge">7 + 0 downloads</span>
+          </div>
+          <p class="card-summary">Compact PEFT LoRA adapters for edge deployment (Llama-3.2 3B) and Alpaca-cleaned instruction following (Qwen2.5 7B, Apache-2.0).</p>
+          <div class="tech-pills">
             <span class="tech-pill">PEFT Safetensors</span>
+            <span class="tech-pill">Llama-3.2 3B</span>
+            <span class="tech-pill">Qwen2.5 7B</span>
           </div>
           <div class="install-stack card-install">
             <span class="install-label">hugging face adapter</span>
             <pre class="install"><span class="copy-wrap"><button class="copy" type="button" data-copy="git clone https://huggingface.co/Sandeep4235/llama3-2-lora-wisdom">copy</button></span><code><span class="prompt">$</span> git clone https://huggingface.co/Sandeep4235/llama3-2-lora-wisdom</code></pre>
           </div>
           <div class="card-link-bar">
-            <span>License: Llama-3.2</span>
-            <a href="https://huggingface.co/Sandeep4235/llama3-2-lora-wisdom" target="_blank" rel="noopener">View Model Card →</a>
-          </div>
-        </article>
-
-        <!-- Model 4 -->
-        <article class="spotlight-card">
-          <div class="card-top">
-            <span class="card-cmd">qwen2.5-7b-adapter</span>
-            <span class="card-badge">New Release</span>
-          </div>
-          <p class="card-summary">Qwen2.5-7B Instruct adapter fine-tuned on alpaca-cleaned conversational data using Unsloth QLoRA with 4-bit quantization, optimized for reliable instruction-following microservices.</p>
-          <div class="tech-pills">
-            <span class="tech-pill">Qwen2.5 7B</span>
-            <span class="tech-pill">Alpaca Cleaned</span>
-            <span class="tech-pill">Apache-2.0</span>
-            <span class="tech-pill">PEFT Adapter</span>
-          </div>
-          <div class="install-stack card-install">
-            <span class="install-label">hugging face adapter</span>
-            <pre class="install"><span class="copy-wrap"><button class="copy" type="button" data-copy="git clone https://huggingface.co/Sandeep4235/qwen2.5-7b-adapter">copy</button></span><code><span class="prompt">$</span> git clone https://huggingface.co/Sandeep4235/qwen2.5-7b-adapter</code></pre>
-          </div>
-          <div class="card-link-bar">
-            <span>License: Apache-2.0</span>
-            <a href="https://huggingface.co/Sandeep4235/qwen2.5-7b-adapter" target="_blank" rel="noopener">View Model Card →</a>
+            <a href="https://huggingface.co/Sandeep4235/llama3-2-lora-wisdom" target="_blank" rel="noopener noreferrer">Llama-3.2 LoRA →</a>
+            <a href="https://huggingface.co/Sandeep4235/qwen2.5-7b-adapter" target="_blank" rel="noopener noreferrer">Qwen2.5 Adapter →</a>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- SECTION 2: FLAGSHIP SYSTEMS GALLERY -->
-    <section class="section" id="systems" aria-labelledby="systems-title">
+    <!-- RESEARCH -->
+    <section class="section section-divider" id="research" aria-labelledby="research-title">
       <div class="section-head">
-        <p class="section-eyebrow">production systems · agent coordination</p>
-        <h2 class="section-title" id="systems-title">flagship <em>systems.</em></h2>
-        <p class="section-desc">Architectures designed for resilience: deterministic state graphs, runtime exception fallback loops, and enterprise security guardrails.</p>
-      </div>
-
-      <div class="filter-bar">
-        <button class="filter-btn" type="button" data-filter="all" data-active="true">all systems</button>
-        <button class="filter-btn" type="button" data-filter="public" data-active="false">public repositories</button>
-        <button class="filter-btn" type="button" data-filter="agentic" data-active="false">agentic &amp; orchestration</button>
-        <button class="filter-btn" type="button" data-filter="legal" data-active="false">legal &amp; compliance</button>
-      </div>
-
-      <div class="gallery-grid">
-        <!-- System 1: NexusGraph (Public) -->
-        <article class="gallery-card" data-category="public agentic">
-          <div class="gallery-card-top">
-            <span class="gallery-num">01 / GRAPH MEMORY</span>
-            <span class="public-badge">public repo</span>
-          </div>
-          <h3 class="gallery-card-title">NexusGraph</h3>
-          <p class="gallery-card-desc">FalkorDB-native graph engine replacing vector chunking with sparse-matrix GraphBLAS traversal. Features automated FastMCP tools and deterministic traces.</p>
-          <div class="tech-pills">
-            <span class="tech-pill">FalkorDB</span>
-            <span class="tech-pill">FastMCP</span>
-            <span class="tech-pill">Python</span>
-            <span class="tech-pill">GraphBLAS</span>
-          </div>
-          <div class="gallery-card-foot">
-            <button class="inspect-btn" type="button" data-inspect="nexusgraph">Inspect Specs</button>
-            <a href="https://github.com/Sandeep-Hipparagi/NexusGraph" target="_blank" rel="noopener">GitHub Repo →</a>
-          </div>
-        </article>
-
-        <!-- System 2: Griffin-R (Public) -->
-        <article class="gallery-card" data-category="public agentic">
-          <div class="gallery-card-top">
-            <span class="gallery-num">02 / INTERVIEWER</span>
-            <span class="public-badge">public repo</span>
-          </div>
-          <h3 class="gallery-card-title">Griffin-R</h3>
-          <p class="gallery-card-desc">Full-stack real-time technical interviewer combining Tavus CVI Digital Human and LiveKit SFU voice pipeline with Pydantic state validation.</p>
-          <div class="tech-pills">
-            <span class="tech-pill">Tavus CVI</span>
-            <span class="tech-pill">LiveKit SFU</span>
-            <span class="tech-pill">Pydantic</span>
-            <span class="tech-pill">FastAPI</span>
-          </div>
-          <div class="gallery-card-foot">
-            <button class="inspect-btn" type="button" data-inspect="griffin">Inspect Specs</button>
-            <a href="https://github.com/Sandeep-Hipparagi/Griffin-R" target="_blank" rel="noopener">GitHub Repo →</a>
-          </div>
-        </article>
-
-        <!-- System 3: SLNG-AI (Public) -->
-        <article class="gallery-card" data-category="public legal">
-          <div class="gallery-card-top">
-            <span class="gallery-num">03 / SOVEREIGN VOICE</span>
-            <span class="public-badge">public repo</span>
-          </div>
-          <h3 class="gallery-card-title">SLNG-AI</h3>
-          <p class="gallery-card-desc">Sovereign Indic Triage &amp; Compliance Voice Agent built with slng-ai/unmute, SLNG Gateway, and Google Gemini 2.5 Flash for statutory cybercrime triage.</p>
-          <div class="tech-pills">
-            <span class="tech-pill">SLNG Voice</span>
-            <span class="tech-pill">Gemini 2.5 Flash</span>
-            <span class="tech-pill">Indic Triage</span>
-            <span class="tech-pill">BNS 2023</span>
-          </div>
-          <div class="gallery-card-foot">
-            <button class="inspect-btn" type="button" data-inspect="slng">Inspect Specs</button>
-            <a href="https://github.com/Sandeep-Hipparagi/SLNG-AI" target="_blank" rel="noopener">GitHub Repo →</a>
-          </div>
-        </article>
-
-        <!-- System 4: Inference-Pareto-Router (Public) -->
-        <article class="gallery-card" data-category="public agentic">
-          <div class="gallery-card-top">
-            <span class="gallery-num">04 / MODEL ROUTER</span>
-            <span class="public-badge">public repo</span>
-          </div>
-          <h3 class="gallery-card-title">Inference-Pareto-Router</h3>
-          <p class="gallery-card-desc">A 2D Model Tier &amp; Reasoning Effort Routing Engine optimizing inference cost, token budget, and task latency across local and frontier models.</p>
-          <div class="tech-pills">
-            <span class="tech-pill">Python</span>
-            <span class="tech-pill">Pareto Frontier</span>
-            <span class="tech-pill">Routing</span>
-            <span class="tech-pill">Latency Eval</span>
-          </div>
-          <div class="gallery-card-foot">
-            <button class="inspect-btn" type="button" data-inspect="router">Inspect Specs</button>
-            <a href="https://github.com/Sandeep-Hipparagi/Inference-Pareto-Router" target="_blank" rel="noopener">GitHub Repo →</a>
-          </div>
-        </article>
-
-        <!-- System 5: aegis-core (Public) -->
-        <article class="gallery-card" data-category="public legal">
-          <div class="gallery-card-top">
-            <span class="gallery-num">05 / MCP SECURITY</span>
-            <span class="public-badge">public repo</span>
-          </div>
-          <h3 class="gallery-card-title">aegis-core</h3>
-          <p class="gallery-card-desc">Deterministic zero-trust policy enclave, fail-closed schema validator, DPDP Act 2023 PII sanitizer, and cryptographic WORM audit ledger for MCP tools.</p>
-          <div class="tech-pills">
-            <span class="tech-pill">Model Context Protocol</span>
-            <span class="tech-pill">DPDP Act</span>
-            <span class="tech-pill">PII Sanitizer</span>
-            <span class="tech-pill">Zero-Trust</span>
-          </div>
-          <div class="gallery-card-foot">
-            <button class="inspect-btn" type="button" data-inspect="aegis">Inspect Specs</button>
-            <a href="https://github.com/Sandeep-Hipparagi/aegis-core" target="_blank" rel="noopener">GitHub Repo →</a>
-          </div>
-        </article>
-
-        <!-- System 6: aware.ai (Private) -->
-        <article class="gallery-card" data-category="agentic">
-          <div class="gallery-card-top">
-            <span class="gallery-num">06 / ADAPTIVE INFERENCE</span>
-            <span class="private-badge">private · client work</span>
-          </div>
-          <h3 class="gallery-card-title">aware.ai</h3>
-          <p class="gallery-card-desc">Dual-plane local-first inference gateway with Redis state persistence, active PII masking, and automated exception fallback for enterprise privacy compliance.</p>
-          <div class="tech-pills">
-            <span class="tech-pill">FastAPI</span>
-            <span class="tech-pill">Ollama</span>
-            <span class="tech-pill">Redis</span>
-            <span class="tech-pill">OWASP Gateways</span>
-          </div>
-          <div class="gallery-card-foot">
-            <button class="inspect-btn" type="button" data-inspect="aware">Inspect Architecture</button>
-            <span style="color: var(--dark-ink-dim);">Enterprise Deployment</span>
-          </div>
-        </article>
-
-        <!-- System 7: Universal AI Switchboard (Private) -->
-        <article class="gallery-card" data-category="agentic">
-          <div class="gallery-card-top">
-            <span class="gallery-num">07 / MCP SWITCHBOARD</span>
-            <span class="private-badge">private · client work</span>
-          </div>
-          <h3 class="gallery-card-title">Universal AI Switchboard</h3>
-          <p class="gallery-card-desc">Graph-driven orchestration switchboard connecting swappable MCP tool agents with deterministic self-healing loops and Human-in-the-Loop checkpoints.</p>
-          <div class="tech-pills">
-            <span class="tech-pill">LangGraph</span>
-            <span class="tech-pill">MCP</span>
-            <span class="tech-pill">Self-Healing</span>
-            <span class="tech-pill">HitL Gates</span>
-          </div>
-          <div class="gallery-card-foot">
-            <button class="inspect-btn" type="button" data-inspect="switchboard">Inspect Architecture</button>
-            <span style="color: var(--dark-ink-dim);">Internal Platform</span>
-          </div>
-        </article>
-
-        <!-- System 8: Autonomous QA Agent (Private) -->
-        <article class="gallery-card" data-category="agentic">
-          <div class="gallery-card-top">
-            <span class="gallery-num">08 / SELF-HEALING QA</span>
-            <span class="private-badge">private · client work</span>
-          </div>
-          <h3 class="gallery-card-title">Autonomous QA Agent</h3>
-          <p class="gallery-card-desc">Meta-agent coordinating three decoupled agents (Planner, Generator, Healer) via an event-driven deterministic state graph for automated web test lifecycles.</p>
-          <div class="tech-pills">
-            <span class="tech-pill">LangGraph</span>
-            <span class="tech-pill">FastAPI</span>
-            <span class="tech-pill">Schema Evals</span>
-            <span class="tech-pill">Playwright</span>
-          </div>
-          <div class="gallery-card-foot">
-            <button class="inspect-btn" type="button" data-inspect="qa-agent">Inspect Architecture</button>
-            <span style="color: var(--dark-ink-dim);">Internal Platform</span>
-          </div>
-        </article>
-
-        <!-- System 9: NyayaRakshak (Private) -->
-        <article class="gallery-card" data-category="legal">
-          <div class="gallery-card-top">
-            <span class="gallery-num">09 / LEGAL COMPLIANCE</span>
-            <span class="private-badge">private · client work</span>
-          </div>
-          <h3 class="gallery-card-title">NyayaRakshak</h3>
-          <p class="gallery-card-desc">Statutory cybercrime complaint auditor mapping citizen reports against the Bharatiya Nyaya Sanhita (BNS) 2023 with transactional integrity verification.</p>
-          <div class="tech-pills">
-            <span class="tech-pill">Sarvam AI</span>
-            <span class="tech-pill">Cloud Run</span>
-            <span class="tech-pill">BNS 2023</span>
-            <span class="tech-pill">OCR Pipeline</span>
-          </div>
-          <div class="gallery-card-foot">
-            <button class="inspect-btn" type="button" data-inspect="nyayarakshak">Inspect Architecture</button>
-            <span style="color: var(--dark-ink-dim);">Legal-Tech Solution</span>
-          </div>
-        </article>
-
-        <!-- System 10: CyberGuard 1930 (Private) -->
-        <article class="gallery-card" data-category="legal">
-          <div class="gallery-card-top">
-            <span class="gallery-num">10 / FRAUD DEFENSE</span>
-            <span class="private-badge">private · client work</span>
-          </div>
-          <h3 class="gallery-card-title">CyberGuard 1930</h3>
-          <p class="gallery-card-desc">Voice-first Indic financial fraud portal facilitating real-time voice reporting, automated entity extraction, and cryptographic evidence hash validation.</p>
-          <div class="tech-pills">
-            <span class="tech-pill">Sarvam (Saaras, Bulbul)</span>
-            <span class="tech-pill">TypeScript</span>
-            <span class="tech-pill">RBAC</span>
-            <span class="tech-pill">Evidence Hash</span>
-          </div>
-          <div class="gallery-card-foot">
-            <button class="inspect-btn" type="button" data-inspect="cyberguard">Inspect Architecture</button>
-            <span style="color: var(--dark-ink-dim);">Law Enforcement Portal</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- SECTION 3: RESEARCH & IEEE -->
-    <section class="section" id="research" aria-labelledby="research-title">
-      <div class="section-head">
-        <p class="section-eyebrow">academic foundations · peer-reviewed publications</p>
+        <p class="section-eyebrow">peer-reviewed publication &amp; active research</p>
         <h2 class="section-title" id="research-title">research &amp; <em>publications.</em></h2>
-        <p class="section-desc">Bridging academic machine learning research with industrial systems engineering to build transparent, reliable AI architectures.</p>
       </div>
 
       <div class="research-card">
@@ -1898,167 +1848,130 @@
         <h3 class="research-title">Artist Based Video Recommendation System using Machine Learning</h3>
         <p class="research-citation">
           <strong>Authors:</strong> Sandeep Sukumar Hipparagi, V. Ramana Murthy Oruganti<br/>
-          <strong>Proceedings:</strong> 2021 Third International Conference on Inventive Research in Computing Applications (ICIRCA), IEEE Xplore.<br/>
-          <strong>Focus:</strong> Computational content-based filtering, feature extraction, and latent preference mapping algorithms.
+          <strong>Proceedings:</strong> 2021 Third International Conference on Inventive Research in Computing Applications (ICIRCA), IEEE Xplore · DOI: <code>10.1109/icirca51532.2021.9544976</code>
         </p>
-        <a class="research-doi-link" href="https://ieeexplore.ieee.org/document/9572793" target="_blank" rel="noopener">
-          <span>Read on IEEE Xplore Digital Library</span>
-          <span>→</span>
-        </a>
+        <div style="display: flex; gap: 18px; flex-wrap: wrap;">
+          <a class="research-doi-link" href="https://ieeexplore.ieee.org/document/9544976" target="_blank" rel="noopener noreferrer">Read on IEEE Xplore →</a>
+          <a class="research-doi-link" href="https://doi.org/10.1109/icirca51532.2021.9544976" target="_blank" rel="noopener noreferrer">Resolve DOI ↗</a>
+        </div>
       </div>
 
-      <div style="background: var(--dark-bg-elev); border: 1px solid var(--dark-rule); border-radius: var(--radius-md); padding: 24px;">
-        <h4 style="margin: 0 0 12px 0; font-size: 15px; color: var(--dark-ink);">Active Research Areas:</h4>
-        <ul style="margin: 0; padding-left: 20px; font-size: 14px; color: var(--dark-ink-soft); line-height: 1.6;">
-          <li>Multi-agent coordination paradigms, self-healing state graphs, and Human-in-the-Loop verification checkpoints.</li>
-          <li>Developing localization and vernacular reasoning frameworks for open-weight LLMs across Indic languages.</li>
-          <li>Mitigating information inequality in widespread enterprise AI adoption through lightweight edge quantizations.</li>
-        </ul>
+      <div class="research-card" style="margin-bottom: 0;">
+        <h4 style="margin: 0 0 8px 0; font-size: 16px; font-weight: 800;">Field Engineering Monographs</h4>
+        <p class="research-citation">Long-form post-mortems covering MCP zero-trust enclaves, SNR context firewalls, Pareto routing, and biological RL virtual labs are published at <a href="https://sandeep-hipparagi.github.io/" target="_blank" rel="noopener noreferrer" style="color: var(--accent-link); font-weight: 700; text-decoration: underline;">sandeep-hipparagi.github.io</a>.</p>
       </div>
     </section>
 
-    <!-- SECTION 4: PROFESSIONAL EXPERIENCE -->
+    <!-- EXPERIENCE & CREDENTIALS -->
     <section class="section" id="experience" aria-labelledby="experience-title">
       <div class="section-head">
-        <p class="section-eyebrow">career trajectory · production engineering</p>
+        <p class="section-eyebrow">career trajectory · production systems</p>
         <h2 class="section-title" id="experience-title">work <em>experience.</em></h2>
       </div>
 
-      <div class="timeline">
-        <!-- Experience 1 -->
+      <div class="timeline" style="margin-bottom: 48px;">
         <div class="timeline-item">
-          <h3 class="timeline-title">BluePatterns AI — AI/ML Developer &amp; Founder</h3>
+          <h3 class="timeline-title">BluePatterns AI — Founder &amp; Principal AI Systems Architect</h3>
           <div class="timeline-meta">Bengaluru, India · April 2025 – Present</div>
           <ul class="timeline-bullets">
-            <li>Architected and deployed <strong>aware.ai</strong>, an adaptive multi-agent inference layer featuring automated exception fallback logic and self-healing state-recovery loops for enterprise workflows.</li>
-            <li>Built long-running agent execution pipelines using <strong>OpenClaw</strong> and <strong>LangGraph</strong> capable of multi-step autonomous reasoning and scheduled background execution.</li>
-            <li>Designed strict, idempotent JSON schemas and tool definitions for agent tool-calling, enabling safe third-party SaaS integrations and enterprise multi-tenancy controls.</li>
-            <li>Engineered pre-deployment evaluation pipelines to measure prompt resilience, structural output drift, and agent logic stability with safe rollback capabilities.</li>
+            <li>Architected deterministic control planes, zero-trust MCP policy enclaves, Tier 1–5 provenance verifiers, and sub-millisecond Pareto inference routers for production agent workflows.</li>
+            <li>Designed reproducible CI-gated evaluation harnesses and open-source packages across PyPI, npm, GHCR, and Hugging Face.</li>
+            <li>Built high-reliability vertical AI architectures across multilingual Indic voice triage, statutory compliance auditing, and domain-specific RL simulation.</li>
           </ul>
         </div>
 
-        <!-- Experience 2 -->
         <div class="timeline-item">
           <h3 class="timeline-title">Tata Consultancy Services (TCS) — Senior System Engineer</h3>
           <div class="timeline-meta">Bengaluru, India · Dec 2022 – May 2025</div>
           <ul class="timeline-bullets">
-            <li>Built and maintained enterprise-grade Python microservices, data pipelines, and transactional layers using PostgreSQL and Redis under mission-critical SLAs.</li>
-            <li>Engineered secure third-party API connector frameworks managing OAuth flows, high-concurrency rate limiting, and defensive data validation mechanisms.</li>
-            <li>Managed production observability (SigNoz, Datadog), driving down API latency through automated query optimization, strategic database indexing, and retry semantics.</li>
-            <li>Refactored legacy batch architectures into robust state-managed workflows, minimizing transactional failure rates during unexpected downtime.</li>
+            <li>Built enterprise Python microservices, PostgreSQL/Redis transaction pipelines, and OAuth-hardened third-party API connectors under strict production SLAs.</li>
+            <li>Operated production observability (SigNoz, Datadog) and refactored legacy batch pipelines into state-managed workflows.</li>
           </ul>
         </div>
 
-        <!-- Experience 3 -->
         <div class="timeline-item">
           <h3 class="timeline-title">National Institute of Technology (NIT), Tiruchirappalli — Engineer Intern</h3>
           <div class="timeline-meta">Tiruchirappalli, India · 2020 – 2021</div>
           <ul class="timeline-bullets">
-            <li>Conducted foundational engineering research and collaborated on machine learning problem-solving within applied academic and computational frameworks.</li>
+            <li>Conducted applied machine learning and computational engineering research.</li>
           </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 5: EDUCATION & CREDENTIALS -->
-    <section class="section" id="credentials" aria-labelledby="credentials-title">
-      <div class="section-head">
-        <p class="section-eyebrow">education &amp; verified certifications</p>
-        <h2 class="section-title" id="credentials-title">education &amp; <em>credentials.</em></h2>
-      </div>
-
-      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 32px;">
-        <div style="background: var(--dark-bg-elev); border: 1px solid var(--dark-rule); border-radius: var(--radius-md); padding: 20px;">
-          <h4 style="margin: 0 0 6px 0; font-size: 15px; color: var(--dark-ink);">Master's Degree</h4>
-          <p style="margin: 0; font-size: 13px; color: var(--dark-ink-soft);">Amrita Vishwa Vidyapeetham, Coimbatore</p>
-        </div>
-        <div style="background: var(--dark-bg-elev); border: 1px solid var(--dark-rule); border-radius: var(--radius-md); padding: 20px;">
-          <h4 style="margin: 0 0 6px 0; font-size: 15px; color: var(--dark-ink);">Bachelor's Degree</h4>
-          <p style="margin: 0; font-size: 13px; color: var(--dark-ink-soft);">KLE Institute of Technology, Hubli</p>
         </div>
       </div>
 
       <div class="certs-grid">
         <div class="cert-card">
-          <span class="cert-name">Google AI Essentials</span>
-          <span class="cert-issuer">Coursera · Aug 2024</span>
+          <span class="cert-name">Master's Degree</span>
+          <span class="cert-issuer">Amrita Vishwa Vidyapeetham, Coimbatore</span>
         </div>
         <div class="cert-card">
-          <span class="cert-name">Prompt Engineering for Generative AI</span>
-          <span class="cert-issuer">LinkedIn · Jul 2024</span>
+          <span class="cert-name">Bachelor's Degree</span>
+          <span class="cert-issuer">KLE Institute of Technology, Hubli</span>
         </div>
         <div class="cert-card">
-          <span class="cert-name">Databases &amp; SQL for Data Science (Honors)</span>
+          <span class="cert-name">Google AI Essentials &amp; AWS ML</span>
+          <span class="cert-issuer">Coursera · Verified Credentials</span>
+        </div>
+        <div class="cert-card">
+          <span class="cert-name">Machine Learning (Stanford)</span>
+          <span class="cert-issuer">Coursera · Apr 2021</span>
+        </div>
+        <div class="cert-card">
+          <span class="cert-name">Databases &amp; SQL (Honors)</span>
           <span class="cert-issuer">IBM · Jan 2023</span>
         </div>
         <div class="cert-card">
-          <span class="cert-name">ETL: Extract, Transform and Load Data</span>
-          <span class="cert-issuer">CertNexus · Jun 2022</span>
+          <span class="cert-name">Badges &amp; Problem Solving</span>
+          <span class="cert-issuer"><a href="https://www.credly.com/users/sandeep-sukumar-hipparagi" target="_blank" rel="noopener noreferrer" style="color: var(--accent-link); text-decoration: underline;">Credly</a> · <a href="https://www.hackerrank.com/sandeeph1537" target="_blank" rel="noopener noreferrer" style="color: var(--accent-link); text-decoration: underline;">HackerRank</a></span>
         </div>
-        <div class="cert-card">
-          <span class="cert-name">AWS Machine Learning</span>
-          <span class="cert-issuer">Coursera · May 2021</span>
-        </div>
-        <div class="cert-card">
-          <span class="cert-name">Machine Learning (Stanford University)</span>
-          <span class="cert-issuer">Coursera · Apr 2021</span>
-        </div>
-      </div>
-
-      <div style="margin-top: 20px; font-family: 'Geist Mono', monospace; font-size: 12px; color: var(--dark-ink-dim);">
-        Verify verified badges on <a href="https://www.credly.com/users/sandeep-sukumar-hipparagi" target="_blank" rel="noopener" style="color: var(--dark-accent); text-decoration: underline;">Credly</a> · Coding problem-solving on <a href="https://www.hackerrank.com/sandeeph1537" target="_blank" rel="noopener" style="color: var(--dark-accent); text-decoration: underline;">HackerRank</a>.
       </div>
     </section>
 
   </main>
 
   <!-- ============================================================
-       OUTRO / CONTACT FOOTER
+       OUTRO / FOOTER (Zero personal email exposed)
        ============================================================ -->
   <footer class="outro" id="contact">
     <div class="outro-inner">
-      <h2 class="outro-headline">let's build <em>reliable</em> ai.</h2>
+      <h2 class="outro-headline">let's build <em>deterministic</em> ai.</h2>
       <div class="outro-grid">
         <p class="outro-copy">
-          Open for enterprise AI architecture engagements, faculty &amp; research collaborations, and production infrastructure design.<br/><br/>
-          <strong>Available for conversations worldwide.</strong>
+          Available for principal AI systems architecture, agentic control planes, safety evaluations, and research collaborations.<br/><br/>
+          <strong>Connect via LinkedIn, GitHub, or BluePatterns AI.</strong>
         </p>
         <div class="outro-actions">
-          <a class="btn-primary" href="mailto:hipparagi95@gmail.com">
-            <span>✉ Get in touch: hipparagi95@gmail.com</span>
+          <a class="btn-primary" href="https://linkedin.com/in/sandeep-hipparagi/" target="_blank" rel="noopener noreferrer">
+            <span>Connect on LinkedIn →</span>
           </a>
           <div class="social-links">
-            <a href="https://bluepatterns.ai/" target="_blank" rel="noopener">BluePatterns AI</a>
-            <a href="https://linkedin.com/in/sandeep-hipparagi/" target="_blank" rel="noopener">LinkedIn</a>
-            <a href="https://github.com/Sandeep-Hipparagi" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://huggingface.co/Sandeep4235" target="_blank" rel="noopener">Hugging Face</a>
-            <a href="https://twitter.com/hipparagi_here" target="_blank" rel="noopener">X (Twitter)</a>
-            <a href="https://sandeephipparagi.blogspot.com/" target="_blank" rel="noopener">Blog</a>
+            <a href="https://sandeep-hipparagi.github.io/" target="_blank" rel="noopener noreferrer">Monographs</a>
+            <a href="https://bluepatterns.ai/" target="_blank" rel="noopener noreferrer">BluePatterns AI</a>
+            <a href="https://github.com/Sandeep-Hipparagi" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://huggingface.co/Sandeep4235" target="_blank" rel="noopener noreferrer">Hugging Face</a>
+            <a href="https://twitter.com/hipparagi_here" target="_blank" rel="noopener noreferrer">X (Twitter)</a>
+            <a href="https://sandeephipparagi.blogspot.com/" target="_blank" rel="noopener noreferrer">Blog</a>
           </div>
         </div>
       </div>
       <div class="colophon">
         <span>© 2026 Sandeep Hipparagi. All rights reserved.</span>
-        <span>made with <a href="https://github.com/latent-spaces/brag" target="_blank" rel="noopener">/brag</a> · inspired by the <a href="https://latent-spaces.github.io/brag/" target="_blank" rel="noopener">/brag launch site</a></span>
+        <span>made with <a href="https://github.com/latent-spaces/brag" target="_blank" rel="noopener noreferrer">/brag</a> · <a href="https://github.com/Sandeep-Hipparagi/Sandeep-Hipparagi" target="_blank" rel="noopener noreferrer">source repository</a></span>
       </div>
     </div>
   </footer>
 
   <!-- System Inspection Modal -->
   <dialog class="system-modal" id="system-inspect-modal" aria-labelledby="modal-title">
-    <h3 id="modal-title" style="margin: 0 0 16px 0; font-size: 18px; color: var(--dark-ink);">System Details</h3>
-    <div id="modal-body" style="font-size: 14px; color: var(--dark-ink-soft); line-height: 1.55;"></div>
+    <h3 id="modal-title" style="margin: 0 0 14px 0; font-size: 19px; font-weight: 800;">System Details</h3>
+    <div id="modal-body"></div>
     <form method="dialog">
       <button class="modal-close-btn" type="submit">Close</button>
     </form>
   </dialog>
 
-  <!-- ============================================================
-       INLINE JS (Audio, Simulator, Filter, Modals, Copy, Video)
-       ============================================================ -->
   <script>
     (() => {
-      // 1. Web Audio Context for Tactile Micro-Sounds
+      // 1. Web Audio Micro-Sounds
       let audioCtx = null;
       let soundEnabled = true;
 
@@ -2066,9 +1979,7 @@
         if (!audioCtx && (window.AudioContext || window.webkitAudioContext)) {
           audioCtx = new (window.AudioContext || window.webkitAudioContext)();
         }
-        if (audioCtx && audioCtx.state === 'suspended') {
-          audioCtx.resume();
-        }
+        if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
       };
 
       const playClick = (freq = 800, type = 'sine', duration = 0.04) => {
@@ -2100,10 +2011,9 @@
         });
       }
 
-      // 2. Light / Dark Theme Toggle
+      // 2. Milky White (light) / Obsidian Black (dark) Surface Toggle
       const themeToggleBtn = document.getElementById('theme-toggle-btn');
-      const initialTheme = localStorage.getItem('theme') || 'dark';
-
+      const initialTheme = localStorage.getItem('theme') || 'light';
       const applyTheme = (theme) => {
         document.documentElement.classList.remove('dark', 'light');
         document.documentElement.classList.add(theme);
@@ -2120,17 +2030,22 @@
         });
       }
 
-      // 3. Interactive Agent Dispatch & Self-Healing Simulator
+      // 3. Interactive Governed Pipeline Simulator
       const simSteps = document.querySelectorAll('.sim-step');
       const simRunBtn = document.getElementById('sim-run-btn');
       const simFailBtn = document.getElementById('sim-fail-btn');
       const simResetBtn = document.getElementById('sim-reset-btn');
       const simStatus = document.getElementById('sim-status-text');
-      let simTimer = null;
+      let timers = [];
       let isRunning = false;
 
+      const clearTimers = () => {
+        timers.forEach(t => clearTimeout(t));
+        timers = [];
+      };
+
       const resetSimulator = () => {
-        if (simTimer) clearTimeout(simTimer);
+        clearTimers();
         isRunning = false;
         simSteps.forEach(step => {
           step.dataset.state = 'idle';
@@ -2150,22 +2065,22 @@
         initAudio();
 
         const sequence = [
-          { step: 0, delay: 0, sound: 600, label: 'Ingesting intent...' },
-          { step: 1, delay: 500, sound: 800, label: 'PII guardrails verified...' },
-          { step: 2, delay: 1100, sound: 1000, label: 'Model routing calibrated...' },
-          { 
-            step: 3, 
-            delay: 1700, 
-            sound: mode === 'fail-repair' ? 300 : 1200, 
-            label: mode === 'fail-repair' ? 'Simulating node timeout...' : 'Executing reasoning loop...',
+          { step: 0, delay: 0, sound: 600, label: 'agent-snr pruning noise...' },
+          { step: 1, delay: 450, sound: 780, label: 'context-guard compressing ledger...' },
+          { step: 2, delay: 950, sound: 960, label: 'Pareto router selecting (tier, effort)...' },
+          {
+            step: 3,
+            delay: 1450,
+            sound: mode === 'fail-repair' ? 320 : 1140,
+            label: mode === 'fail-repair' ? 'aegis-core blocked unconfirmed call -> HITL gate' : 'aegis-core + sentinel-mcp WORM commit',
             isRepair: mode === 'fail-repair'
           },
-          { step: 4, delay: mode === 'fail-repair' ? 2400 : 2200, sound: 1400, label: 'Self-healing state recovery applied!' },
-          { step: 5, delay: mode === 'fail-repair' ? 3000 : 2700, sound: 1600, label: '200 OK — Delivery complete.' }
+          { step: 4, delay: 2050, sound: 1320, label: 'epistemic-guard Tier 1-5 verified' },
+          { step: 5, delay: 2550, sound: 1520, label: 'agent-benchmark-suite drift <= 3%' }
         ];
 
         sequence.forEach(({ step, delay, sound, label, isRepair }, index) => {
-          setTimeout(() => {
+          timers.push(setTimeout(() => {
             if (!isRunning) return;
             if (simStatus) simStatus.textContent = label;
             playClick(sound, isRepair ? 'sawtooth' : 'sine', isRepair ? 0.08 : 0.04);
@@ -2178,27 +2093,31 @@
                 if (ind) ind.textContent = '✓';
               }
             }
-
             const curr = simSteps[step];
             if (curr) {
               curr.dataset.state = isRepair ? 'repair' : 'active';
               const ind = curr.querySelector('.step-indicator');
-              if (ind) ind.textContent = isRepair ? '!' : '...';
+              if (ind) ind.textContent = isRepair ? '!' : '…';
             }
-
             if (index === sequence.length - 1) {
-              setTimeout(() => {
-                curr.dataset.state = 'success';
-                const ind = curr.querySelector('.step-indicator');
-                if (ind) ind.textContent = '✓';
-                if (simStatus) simStatus.textContent = mode === 'fail-repair' ? 'Self-healed & executed' : 'Execution complete';
-                playClick(1800, 'triangle', 0.1);
+              timers.push(setTimeout(() => {
+                if (curr) {
+                  curr.dataset.state = 'success';
+                  const ind = curr.querySelector('.step-indicator');
+                  if (ind) ind.textContent = '✓';
+                }
+                if (simStatus) {
+                  simStatus.textContent = mode === 'fail-repair'
+                    ? 'Fail-closed gate enforced & audited'
+                    : 'Governed trace verified';
+                }
+                playClick(1700, 'triangle', 0.09);
                 isRunning = false;
                 if (simRunBtn) simRunBtn.disabled = false;
                 if (simFailBtn) simFailBtn.disabled = false;
-              }, 500);
+              }, 450));
             }
-          }, delay);
+          }, delay));
         });
       };
 
@@ -2224,78 +2143,111 @@
           btn.dataset.state = 'copied';
           const orig = btn.textContent;
           btn.textContent = 'copied';
-          setTimeout(() => {
-            btn.dataset.state = '';
-            btn.textContent = orig;
-          }, 1600);
+          setTimeout(() => { btn.dataset.state = ''; btn.textContent = orig; }, 1600);
         });
       });
 
-      // 5. Category Filtering
+      // 5. Category Filtering (Bucket 1 Flagships)
       const filterBtns = document.querySelectorAll('.filter-btn');
       const galleryCards = document.querySelectorAll('.gallery-card');
       filterBtns.forEach(btn => {
         btn.addEventListener('click', () => {
           playClick(900, 'sine', 0.03);
-          filterBtns.forEach(b => b.dataset.active = 'false');
+          filterBtns.forEach(b => { b.dataset.active = 'false'; });
           btn.dataset.active = 'true';
           const filter = btn.dataset.filter || 'all';
           galleryCards.forEach(card => {
             const cats = card.dataset.category || '';
-            if (filter === 'all' || cats.includes(filter)) {
-              card.style.display = 'flex';
-            } else {
-              card.style.display = 'none';
-            }
+            card.style.display = (filter === 'all' || cats.includes(filter)) ? 'flex' : 'none';
           });
         });
       });
 
-      // 6. Systems Inspection Modal
+      // 6. Safe System Inspection Modal (10 Bucket 1 Flagships)
       const modal = document.getElementById('system-inspect-modal');
       const modalTitle = document.getElementById('modal-title');
       const modalBody = document.getElementById('modal-body');
 
       const systemDetails = {
+        'agent-snr': {
+          title: 'agent-snr — L4/L5 Signal Firewall',
+          rows: [
+            ['Architecture', 'Zero-dependency Python signal firewall computing per-message Signal-to-Noise Ratio (SNR), loop-entropy, and goal-drift circuit breakers.'],
+            ['Verification', '108/108 tests passing, mypy strict clean, 163 fuzz probes with 0 crashes, CI green.'],
+            ['Distribution', 'PyPI (agent-snr 0.1.1), GHCR (ghcr.io/sandeep-hipparagi/agent-snr:latest), GitHub Pages monograph, media-v2 reel.']
+          ]
+        },
+        'aegis-core': {
+          title: 'aegis-core — Zero-Trust MCP Policy Enclave',
+          rows: [
+            ['Architecture', 'Deterministic reverse-proxy policy enclave enforcing fail-closed schema validation, HITL gates, DPDP/HIPAA PII sanitization, and SHA-256 WORM audit logging.'],
+            ['Verification', '73 TypeScript + 15 Python tests, SEC-01...09 adversarial suite, CI green.'],
+            ['Distribution', 'npm (@aegiscore-ai/core & sdk 0.1.3), PyPI (aegiscore-ai 0.1.3), GHCR, GitHub Pages monograph, media-v2 reel.']
+          ]
+        },
+        'pareto-router': {
+          title: 'Inference-Pareto-Router — 2D Effort Routing Engine',
+          rows: [
+            ['Architecture', 'Offline 2D (model-tier x reasoning-effort) Pareto frontier calculation with zero network latency in the decision path (p99 0.181 ms).'],
+            ['Verification', '48/48 tests, mypy --strict clean, 214 fuzz probes with 0 crashes, CI green.'],
+            ['Distribution', 'PyPI (pareto-router 0.1.2), GHCR, GitHub Pages monograph, media-v2 reel.']
+          ]
+        },
+        'sentinel-mcp': {
+          title: 'sentinel-mcp — Registry-Ready MCP Server',
+          rows: [
+            ['Architecture', 'Official MCP Registry server (io.github.Sandeep-Hipparagi/sentinel-mcp) combining verify_claim, declarative policy_check, Merkle WORM audit, and FalkorDB-to-SQLite fallback.'],
+            ['Verification', '76/76 tests, 12/12 conformance checks, p95 0.014 ms, CI green.'],
+            ['Distribution', 'PyPI (sentinel-mcp-guard 0.1.1), GHCR, GitHub Pages monograph, media-v2 reel.']
+          ]
+        },
+        'benchmark-suite': {
+          title: 'agent-benchmark-suite — Unified Reproducible Evaluator',
+          rows: [
+            ['Architecture', 'Executes compiled aegis-core (Node) and in-process Python flagship adapters against SHA-256-digested workloads with byte-stable JSON/Markdown leaderboards.'],
+            ['Verification', '85/85 tests, mypy strict clean, CI-enforced <= 3% leaderboard drift gate.'],
+            ['Distribution', 'PyPI (agent-benchmark-suite 0.1.0), GHCR, GitHub Pages monograph, media-v2 reel.']
+          ]
+        },
+        'epistemic-guard': {
+          title: 'epistemic-guard — Provenance & Two-Sided Listening',
+          rows: [
+            ['Architecture', 'Deterministic Tier 1-5 source accountability engine enforcing DO_NOT_SHARE_UNCONFIRMED invariants across MCP 1.x and 2.x interfaces.'],
+            ['Verification', '89/89 tests passing, CI green.'],
+            ['Distribution', 'PyPI (provenance-guard 0.2.2), GHCR, GitHub Pages monograph, media-v2 reel.']
+          ]
+        },
+        'cellgym': {
+          title: 'cellgym — Biologically Grounded RL Virtual Lab',
+          rows: [
+            ['Architecture', 'Gymnasium POMDP virtual laboratory powered by google/cellgemma-e4b with 5 biological guardrail layers (Hill kinetics, scRNA-seq NB noise, OOD guard, wet-lab budget manager) and PPO belief agent.'],
+            ['Verification', '8 pytest suites covering kinetics, OOD, HF artifacts, llama.cpp backend, and thyroid_gpnmb benchmark; CI green.'],
+            ['Distribution', 'Live Vercel Virtual Lab, Hugging Face ZeroGPU Space, and Sandeep4235/cellgemma-e4b-GGUF (3,509 downloads).']
+          ]
+        },
+        'context-guard': {
+          title: 'context-guard — Dual-Layer Context Proxy',
+          rows: [
+            ['Architecture', 'State-ledger compression and context health guardrail exposed as an OpenAI-compatible FastAPI proxy, MCP server, and Python SDK with credential-free CORS.'],
+            ['Verification', '41/41 tests passing, ruff format & lint clean, CI green.'],
+            ['Distribution', 'PyPI (context-guards 0.1.0), GHCR (0.1.0 & latest), GitHub Pages monograph, media-v2 reel.']
+          ]
+        },
         'nexusgraph': {
-          title: 'NexusGraph — Graph-Native AI Memory',
-          body: '<p><strong>Architecture:</strong> FalkorDB sparse-matrix core with GraphBLAS backend.</p><p><strong>Interoperability:</strong> Model Context Protocol (FastMCP) native tool server exposing sub-millisecond graph queries.</p><p><strong>Reliability:</strong> Preserves deterministic audit traces across multi-agent workflows.</p>'
+          title: 'NexusGraph — FalkorDB Graph Brain',
+          rows: [
+            ['Architecture', 'Tenant-isolated FalkorDB GraphBLAS traversal (PageRank, shortest path) with Cypher execution traces, episodic graph memory, and FastMCP tools.'],
+            ['Verification', '38/38 tests including live-FalkorDB integration, CI green.'],
+            ['Distribution', 'GHCR (ghcr.io/sandeep-hipparagi/nexusgraph:latest), GitHub Pages monograph, media-v2 reel.']
+          ]
         },
-        'griffin': {
-          title: 'Griffin-R — Technical Interviewer Dashboard',
-          body: '<p><strong>Architecture:</strong> Real-time video/audio streaming with Tavus CVI Digital Human and LiveKit SFU.</p><p><strong>State Control:</strong> Pydantic structured schemas guarantee compliant state transitions and candidate evaluation notes.</p>'
-        },
-        'slng': {
-          title: 'SLNG-AI — Sovereign Indic Triage Voice Agent',
-          body: '<p><strong>Architecture:</strong> slng-ai/unmute streaming voice gateway connected to Google Gemini 2.5 Flash.</p><p><strong>Compliance:</strong> Statutory legal mapping against Bharatiya Nyaya Sanhita (BNS) 2023 for cybercrime triage.</p>'
-        },
-        'router': {
-          title: 'Inference-Pareto-Router — 2D Effort Engine',
-          body: '<p><strong>Concept:</strong> Calculates the Pareto optimal frontier balancing task reasoning depth against token latency.</p><p><strong>Outcome:</strong> Routes simple queries to localized quantizations while escalating complex logic to frontier models.</p>'
-        },
-        'aegis': {
-          title: 'aegis-core — MCP Security Enclave',
-          body: '<p><strong>Enclave:</strong> Zero-trust policy enforcement for Model Context Protocol tools.</p><p><strong>Governance:</strong> India DPDP Act 2023 PII sanitization and immutable append-only WORM audit ledgers.</p>'
-        },
-        'aware': {
-          title: 'aware.ai — Adaptive Multi-Agent Inference',
-          body: '<p><strong>Architecture:</strong> FastAPI + Ollama dual-plane inference gateway with Redis-backed state persistence.</p><p><strong>Guardrails:</strong> In-flight PII masking and active hallucination filtering pipelines before context hits the model.</p><p><strong>Status:</strong> Private enterprise client infrastructure.</p>'
-        },
-        'switchboard': {
-          title: 'Universal AI Switchboard — Graph-Driven MCP',
-          body: '<p><strong>Engineering:</strong> Runtime failures are captured as state updates and rerouted through deterministic self-healing loops rather than crashing.</p><p><strong>Governance:</strong> Least-privilege token scoping and mandatory Human-in-the-Loop (HitL) approval gates.</p><p><strong>Status:</strong> Private enterprise client infrastructure.</p>'
-        },
-        'qa-agent': {
-          title: 'Autonomous QA Agent — Self-Healing Test Lifecycle',
-          body: '<p><strong>Coordination:</strong> Orchestrates Planner, Generator, and Healer agents via an event-driven deterministic state graph.</p><p><strong>Status:</strong> Private client infrastructure.</p>'
-        },
-        'nyayarakshak': {
-          title: 'NyayaRakshak — BNS 2023 Statutory Auditor',
-          body: '<p><strong>Auditing:</strong> Validates citizen complaints against Indian statutory frameworks (BNS 2023) using the Sarvam stack.</p><p><strong>Status:</strong> Private legal-tech client deployment.</p>'
-        },
-        'cyberguard': {
-          title: 'CyberGuard 1930 — Indic Financial Fraud Portal',
-          body: '<p><strong>Voice First:</strong> Multilingual Indic voice reporting powered by Sarvam AI (Saaras, Bulbul).</p><p><strong>Status:</strong> Private law enforcement client deployment.</p>'
+        'perplexica': {
+          title: 'perplexica — Vane + Harness2 Recursive Search Engine',
+          rows: [
+            ['Architecture', 'Merges Vane (Next.js 16, SearXNG, Playwright, RAG) with Google Research Harness2 (Propose-Probe-Compose over c1..c8 trees & EXPERIENCE.md) via canonical JSON Schema to Pydantic v2 / TypeScript contracts.'],
+            ['Verification', 'Cross-runtime integration test suite (FastAPI + Vane bridge), SQLite trajectory persistence, CI & Vercel CD green.'],
+            ['Artifacts', 'Includes ARCHITECTURE_MERGE_PLAN.md, CODEBASE_REVIEW.md, and interactive HTML workflow diagrams in repository.']
+          ]
         }
       };
 
@@ -2304,16 +2256,25 @@
           e.preventDefault();
           const key = btn.dataset.inspect;
           const data = systemDetails[key];
-          if (data && modal) {
+          if (data && modal && modalTitle && modalBody) {
             modalTitle.textContent = data.title;
-            modalBody.innerHTML = data.body;
+            modalBody.replaceChildren();
+            data.rows.forEach(([k, v]) => {
+              const p = document.createElement('p');
+              p.className = 'modal-kv';
+              const strong = document.createElement('strong');
+              strong.textContent = k + ': ';
+              p.appendChild(strong);
+              p.appendChild(document.createTextNode(v));
+              modalBody.appendChild(p);
+            });
             playClick(1000, 'sine', 0.04);
             modal.showModal();
           }
         });
       });
 
-      // 7. Video Sound Toggle & Placeholder Handling
+      // 7. Launch Video Controls
       const videoEl = document.getElementById('launch-vid');
       const vidSoundBtn = document.getElementById('video-sound-toggle');
       const vidOverlay = document.getElementById('video-placeholder-overlay');
@@ -2324,7 +2285,6 @@
         videoEl.addEventListener('canplay', hideOverlay);
         if (!videoEl.paused) hideOverlay();
       }
-
       if (vidSoundBtn && videoEl) {
         vidSoundBtn.addEventListener('click', () => {
           videoEl.muted = !videoEl.muted;
@@ -2335,7 +2295,6 @@
           playClick(isMuted ? 600 : 1200, 'sine', 0.04);
         });
       }
-
     })();
   </script>
 </body>

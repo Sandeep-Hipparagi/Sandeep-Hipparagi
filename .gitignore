@@ -8,6 +8,10 @@ brag-output/*.mkv
 # Node
 node_modules/
 
+# Audit outputs
+audit/
+workspace_audit/
+
 # OS / editor
 .DS_Store
 Thumbs.db
